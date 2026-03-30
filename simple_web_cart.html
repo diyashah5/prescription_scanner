@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Medicine Cart</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .container { max-width: 1000px; margin: 0 auto; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background-color: #f2f2f2; }
+        .success { color: green; }
+        .error { color: red; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Medicine Cart System</h1>
+        
+        <h2>Available Medicines</h2>
+        <table id="medicines">
+            <tr>
+                <th>Name</th>
+                <th>Generic Name</th>
+                <th>MRP</th>
+                <th>Action</th>
+            </tr>
+            <tr>
+                <td>Oflazest OZ</td>
+                <td>Ofloxacin + Ornidazole</td>
+                <td>₹120.50</td>
+                <td><button onclick="addToCart('Oflazest OZ', 120.50, 'Ofloxacin + Ornidazole')">Add to Cart</button></td>
+            </tr>
+            <tr>
+                <td>Azenac MR</td>
+                <td>Aceclofenac + Paracetamol</td>
+                <td>₹85.75</td>
+                <td><button onclick="addToCart('Azenac MR', 85.75, 'Aceclofenac + Paracetamol')">Add to Cart</button></td>
+            </tr>
+            <tr>
+                <td>Andial</td>
+                <td>Teneligliptin</td>
+                <td>₹150.00</td>
+                <td><button onclick="addToCart('Andial', 150.00, 'Teneligliptin')">Add to Cart</button></td>
+            </tr>
+            <tr>
+                <td>Zofer</td>
+                <td>Ondansetron</td>
+                <td>₹45.25</td>
+                <td><button onclick="addToCart('Zofer', 45.25, 'Ondansetron')">Add to Cart</button></td>
+            </tr>
+        </table>
+
+        <h2>Your Cart</h2>
+        <table id="cart">
+            <tr>
+                <th>Name</th>
+                <th>Generic Name</th>
+                <th>MRP</th>
+                <th>Qty</th>
+                <th>Total</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+            <!-- Cart items will be added here -->
+        </table>
+        <div id="cart-total" style="text-align: right; font-weight: bold; font-size: 1.2em; margin-top: 10px;">
+            Total: ₹0.00
+        </div>
+    </div>
+
+    <script>
+        let cart = JSON.parse(localStorage.getItem('medicineCart')) || [];
+        
+        function updateCartDisplay() {
+            const cartTable = document.getElementById('cart');
+            // Clear existing rows except header
+            while (cartTable.rows.length > 1) {
+                cartTable.deleteRow(1);
+            }
+            
+            let total = 0;
+            
+            cart.forEach((item, index) => {
+                const row = cartTable.insertRow();
+                const itemTotal = item.price * item.quantity;
+                total += itemTotal;
+                
+                row.innerHTML = `
+                    <td>${item.name}</td>
+                    <td>${item.generic}</td>
+                    <td>₹${item.price.toFixed(2)}</td>
+                    <td>
+                        <input type="number" value="${item.quantity}" min="1" 
+                               onchange="updateQuantity(${index}, this.value)" style="width: 50px;">
+                    </td>
+                    <td>₹${itemTotal.toFixed(2)}</td>
+                    <td>${item.status || 'pending_approval'}</td>
+                    <td><button onclick="removeFromCart(${index})">Remove</button></td>
+                `;
+            });
+            
+            document.getElementById('cart-total').textContent = `Total: ₹${total.toFixed(2)}`;
+            // Save to localStorage
+            localStorage.setItem('medicineCart', JSON.stringify(cart));
+        }
+        
+        function addToCart(name, price, generic) {
+            // Check if already in cart
+            const existingItem = cart.find(item => item.name === name);
+            
+            if (existingItem) {
+                existingItem.quantity += 1;
+            } else {
+                cart.push({
+                    name: name,
+                    generic: generic,
+                    price: price,
+                    quantity: 1,
+                    status: 'pending_approval'
+                });
+            }
+            
+            updateCartDisplay();
+            alert(`Added ${name} to cart!`);
+        }
+        
+        function updateQuantity(index, newQuantity) {
+            newQuantity = parseInt(newQuantity, 10);
+            if (newQuantity > 0) {
+                cart[index].quantity = newQuantity;
+                updateCartDisplay();
+            }
+        }
+        
+        function removeFromCart(index) {
+            if (confirm(`Remove ${cart[index].name} from cart?`)) {
+                cart.splice(index, 1);
+                updateCartDisplay();
+            }
+        }
+        
+        // Initialize cart display
+        updateCartDisplay();
+    </script>
+</body>
+</html>

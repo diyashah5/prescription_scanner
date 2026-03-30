@@ -1,0 +1,90 @@
+[
+  {
+    "prescription_id": "c5ac3770-bcf6-4259-b135-50105f7959b8.png",
+    "user_id": 0,
+    "filename": "uploads\\c5ac3770-bcf6-4259-b135-50105f7959b8.png",
+    "upload_time": "2025-09-19T23:29:36.798044",
+    "ocr_result": "Dummy OCR Result: This is a placeholder for real OCR text.",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 16.666666666666664,
+      "risk_level": "HIGH",
+      "validation_checks": [
+        {
+          "check": "Required Elements",
+          "found": 1,
+          "required": 6,
+          "score": 16.666666666666664
+        },
+        {
+          "check": "Prescription Format",
+          "found": 0,
+          "required": 4,
+          "score": 0.0
+        },
+        {
+          "check": "Image Quality",
+          "dimensions": "1000x800",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Required elements missing (e.g., doctor, date, signature).",
+        "No valid medicines found in prescription"
+      ],
+      "matched_medicines": []
+    },
+    "is_authentic": false,
+    "confidence_score": 16.666666666666664,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "4ec34b93-db66-4a66-8843-a1ba8935fb6a.png",
+    "user_id": 0,
+    "filename": "uploads\\4ec34b93-db66-4a66-8843-a1ba8935fb6a.png",
+    "upload_time": "2025-09-20T12:33:11.197047",
+    "ocr_result": "Dummy OCR Result: This is a placeholder for real OCR text.",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 16.666666666666664,
+      "risk_level": "HIGH",
+      "validation_checks": [
+        {
+          "check": "Required Elements",
+          "found": 1,
+          "required": 6,
+          "score": 16.666666666666664
+        },
+        {
+          "check": "Prescription Format",
+          "found": 0,
+          "required": 4,
+          "score": 0.0
+        },
+        {
+          "check": "Image Quality",
+          "dimensions": "1000x800",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Required elements missing (e.g., doctor, date, signature).",
+        "No valid medicines found in prescription"
+      ],
+      "matched_medicines": []
+    },
+    "is_authentic": false,
+    "confidence_score": 16.666666666666664,
+    "risk_level": "HIGH"
+  }
+]

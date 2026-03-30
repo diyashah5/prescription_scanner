@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prescription OCR</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            max-width: 900px; 
+            margin: 0 auto; 
+            padding: 20px; 
+            background-color: #f5f7fa;
+        }
+        .container { 
+            margin-top: 30px; 
+            text-align: center; 
+        }
+        .upload-box {
+            border: 2px dashed #ccc;
+            padding: 40px;
+            border-radius: 8px;
+            margin: 20px 0;
+            cursor: pointer;
+            background: white;
+            transition: all 0.3s ease;
+        }
+        .upload-box:hover { 
+            border-color: #4CAF50;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        #preview { 
+            max-width: 100%; 
+            margin: 20px 0; 
+            display: none;
+            border-radius: 4px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        #result { 
+            margin-top: 20px; 
+            text-align: left; 
+        }
+        .btn {
+            background-color: #4CAF50;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+        .btn:hover {
+            background-color: #45a049;
+        }
+        .btn:disabled { 
+            background-color: #cccccc;
+            cursor: not-allowed;
+        }
+        .loading {
+            text-align: center;
+            padding: 30px;
+            color: #555;
+        }
+        .spinner {
+            border: 4px solid rgba(0,0,0,0.1);
+            border-top: 4px solid #4CAF50;
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            animation: spin 1s linear infinite;
+            margin: 20px auto;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        .section {
+            margin: 25px 0;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        .extracted-text {
+            white-space: pre-wrap;
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 6px;
+            font-family: 'Courier New', monospace;
+            max-height: 300px;
+            overflow-y: auto;
+            border: 1px solid #e9ecef;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+        .error-message {
+            color: #d32f2f;
+            background: #ffebee;
+            padding: 15px 20px;
+            border-radius: 6px;
+            border-left: 4px solid #f44336;
+            margin: 20px 0;
+        }
+        .medicine-card {
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 15px 0;
+            background: #fff;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .medicine-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .medicine-card h3 {
+            margin-top: 0;
+            color: #2c3e50;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
+        }
+        .confidence-badge {
+            font-size: 0.85em;
+            background: #e3f2fd;
+            color: #1976d2;
+            padding: 2px 8px;
+            border-radius: 10px;
+            margin-left: 10px;
+            font-weight: normal;
+        }
+        .add-to-cart {
+            background: #2196f3;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+            margin-top: 10px;
+            transition: background-color 0.2s;
+        }
+        .add-to-cart:hover {
+            background: #1976d2;
+        }
+        .file-info {
+            margin-top: 10px;
+            font-size: 14px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Prescription OCR</h1>
+        <p>Upload a prescription image to extract text and identify medicines</p>
+        
+        <form id="uploadForm">
+            <div class="upload-box" id="dropZone">
+                <p>📄 Drag & drop an image here or click to select</p>
+                <p class="file-info" id="fileName"></p>
+                <input type="file" id="fileInput" accept="image/*" style="display: none;">
+            </div>
+            <img id="preview" alt="Preview">
+            <div>
+                <button type="submit" class="btn" id="submitBtn" disabled>Process Prescription</button>
+            </div>
+        </form>
+        
+        <div id="result"></div>
+    </div>
+    
+    <script>
+        const dropZone = document.getElementById('dropZone');
+        const fileInput = document.getElementById('fileInput');
+        const preview = document.getElementById('preview');
+        const submitBtn = document.getElementById('submitBtn');
+        const resultDiv = document.getElementById('result');
+        const fileNameSpan = document.getElementById('fileName');
+        
+        // Handle drag and drop
+        ['dragenter', 'dragover', 'dragleave', 'drop'].forEach(eventName => {
+            dropZone.addEventListener(eventName, preventDefaults, false);
+            document.body.addEventListener(eventName, preventDefaults, false);
+        });
+        
+        function preventDefaults(e) {
+            e.preventDefault();
+            e.stopPropagation();
+        }
+        
+        ['dragenter', 'dragover'].forEach(eventName => {
+            dropZone.addEventListener(eventName, highlight, false);
+        });
+        
+        ['dragleave', 'drop'].forEach(eventName => {
+            dropZone.addEventListener(eventName, unhighlight, false);
+        });
+        
+        function highlight() {
+            dropZone.style.borderColor = '#4CAF50';
+            dropZone.style.background = '#f0f9f0';
+        }
+        
+        function unhighlight() {
+            dropZone.style.borderColor = '#ccc';
+            dropZone.style.background = 'white';
+        }
+        
+        // Handle file selection
+        dropZone.addEventListener('click', () => fileInput.click());
+        
+        fileInput.addEventListener('change', handleFileSelect);
+        dropZone.addEventListener('drop', handleDrop);
+        
+        function handleFileSelect(e) {
+            const files = e.target.files || (e.dataTransfer && e.dataTransfer.files);
+            if (files && files.length > 0) {
+                handleFiles(files);
+            }
+        }
+        
+        function handleDrop(e) {
+            const dt = e.dataTransfer;
+            const files = dt.files;
+            handleFiles(files);
+        }
+        
+        function handleFiles(files) {
+            if (files.length > 0) {
+                const file = files[0];
+                
+                // Update file name display
+                fileNameSpan.textContent = `Selected: ${file.name} (${formatFileSize(file.size)})`;
+                
+                // Show preview if it's an image
+                if (file.type.startsWith('image/')) {
+                    const reader = new FileReader();
+                    reader.onload = function(e) {
+                        preview.src = e.target.result;
+                        preview.style.display = 'block';
+                        submitBtn.disabled = false;
+                    }
+                    reader.readAsDataURL(file);
+                } else {
+                    preview.style.display = 'none';
+                    submitBtn.disabled = true;
+                    fileNameSpan.innerHTML = `<span style="color: #d32f2f;">Please select an image file</span>`;
+                }
+            }
+        }
+        
+        function formatFileSize(bytes) {
+            if (bytes === 0) return '0 Bytes';
+            const k = 1024;
+            const sizes = ['Bytes', 'KB', 'MB', 'GB'];
+            const i = Math.floor(Math.log(bytes) / Math.log(k));
+            return parseFloat((bytes / Math.pow(k, i)).toFixed(2)) + ' ' + sizes[i];
+        }
+        
+        // Function to format medicine details
+        function formatMedicine(medicine) {
+            return `
+                <div class="medicine-card">
+                    <h3>${medicine.medicine_name} 
+                        <span class="confidence-badge">${Math.round(medicine.confidence || 0)}% match</span>
+                    </h3>
+                    ${medicine.details && medicine.details.dosage ? 
+                        `<p><strong>💊 Dosage:</strong> ${medicine.details.dosage}</p>` : ''}
+                    ${medicine.details && medicine.details.original_text ? 
+                        `<p><strong>📝 Original Text:</strong> ${medicine.details.original_text}</p>` : ''}
+                    <button class="add-to-cart" data-medicine='${JSON.stringify(medicine).replace(/'/g, '&apos;')}'>
+                        🛒 Add to Cart
+                    </button>
+                </div>`;
+        }
+
+        // Handle form submission
+        document.getElementById('uploadForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const file = fileInput.files[0];
+            if (!file) return;
+            
+            const formData = new FormData();
+            formData.append('file', file);
+            
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Processing...';
+            resultDiv.innerHTML = `
+                <div class="loading">
+                    <p>Processing your prescription...</p>
+                    <div class="spinner"></div>
+                    <p>This may take a few moments</p>
+                </div>`;
+            
+            try {
+                // First, upload the file
+                const uploadResponse = await fetch('/upload', {
+                    method: 'POST',
+                    body: formData
+                });
+                
+                if (!uploadResponse.ok) {
+                    const error = await uploadResponse.json().catch(() => ({}));
+                    throw new Error(error.detail || `Server responded with status: ${uploadResponse.status}`);
+                }
+                
+                const result = await uploadResponse.json();
+                
+                if (result.status === 'success') {
+                    // Display extracted text
+                    let html = `
+                        <div class="section">
+                            <h2>📋 Extracted Text</h2>
+                            <div class="extracted-text">${result.extracted_text || 'No text was extracted from the image.'}</div>
+                        </div>`;
+                    
+                    // Display matched medicines if any
+                    if (result.matched_medicines && result.matched_medicines.length > 0) {
+                        html += `
+                            <div class="section">
+                                <h2>💊 Matched Medicines (${result.matched_medicines.length} found)</h2>
+                                <div class="medicines-list">
+                                    ${result.matched_medicines.map(med => formatMedicine(med)).join('')}
+                                </div>
+                            </div>`;
+                    } else {
+                        html += `
+                            <div class="section">
+                                <h2>🔍 No Medicines Matched</h2>
+                                <p>No medicines were automatically matched. Please check the extracted text above.</p>
+                            </div>`;
+                    }
+                    
+                    resultDiv.innerHTML = html;
+                    
+                    // Add event listeners to the Add to Cart buttons
+                    document.querySelectorAll('.add-to-cart').forEach(button => {
+                        button.addEventListener('click', function() {
+                            try {
+                                const medicine = JSON.parse(this.getAttribute('data-medicine'));
+                                // Here you would typically add to cart
+                                alert(`✅ Added ${medicine.medicine_name} to cart!`);
+                                // You can implement actual cart functionality here
+                            } catch (e) {
+                                console.error('Error adding to cart:', e);
+                                alert('Failed to add to cart. Please try again.');
+                            }
+                        });
+                    });
+                    
+                } else {
+                    throw new Error(result.detail || 'Failed to process the image');
+                }
+            } catch (error) {
+                console.error('Error:', error);
+                resultDiv.innerHTML = `
+                    <div class="error-message">
+                        <h3>❌ Error Processing Prescription</h3>
+                        <p>${error.message || 'An error occurred while processing the image. Please try again.'}</p>
+                        <p><small>If the problem persists, please try with a clearer image or contact support.</small></p>
+                    </div>`;
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'Process Prescription';
+            }
+        });
+    </script>
+</body>
+</html>

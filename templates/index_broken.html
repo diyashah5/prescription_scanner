@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prescription Scanner</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <link rel="stylesheet" href="/static/user-portal-styles.css">
+</head>
+<body>
+    {% if admin_mode %}
+    <div class="center-wrapper" id="admin-center-wrapper">
+        <h2 class="admin-title" id="admin-title">Admin Panel</h2>
+        <div class="admin-login-section" id="admin-login-section">
+            <div class="auth-tabs">
+                <button class="auth-tab-btn active" data-auth="admin-login" title="Switch to admin login">Admin Login</button>
+                <button class="auth-tab-btn" data-auth="admin-register" title="Switch to admin registration">Register</button>
+            </div>
+            <div id="admin-login-form" class="auth-form">
+                <h3>Admin Portal</h3>
+                <div class="form-group">
+                    <label for="admin-email">Email</label>
+                    <input type="email" id="admin-email" name="admin-email" placeholder="Enter admin email" title="Enter your admin email address" required>
+                </div>
+                <div class="form-group">
+                    <label for="admin-login-password">Password</label>
+                    <input type="password" id="admin-login-password" name="admin-login-password" placeholder="Enter password" title="Enter your admin password" required>
+                </div>
+                <button type="button" id="admin-login-btn" class="btn" title="Click to login as admin">Login</button>
+                <p id="admin-login-error" class="error-message"></p>
+            </div>
+            <div id="admin-register-form" class="auth-form">
+                <h3>Admin Registration</h3>
+                <div class="form-group">
+                    <label for="admin-reg-fullname">Full Name</label>
+                    <input type="text" id="admin-reg-fullname" name="admin-reg-fullname" placeholder="Enter your full name" title="Enter your full name for admin registration" required>
+                </div>
+                <div class="form-group">
+                    <label for="admin-reg-email">Email</label>
+                    <input type="email" id="admin-reg-email" name="admin-reg-email" placeholder="Enter your email" title="Enter your email for admin registration" required>
+                </div>
+                <div class="form-group">
+                    <label for="admin-reg-password">Password</label>
+                    <input type="password" id="admin-reg-password" name="admin-reg-password" placeholder="Enter password" title="Create a secure admin password" required>
+                </div>
+                <button type="button" id="admin-register-btn" class="btn" title="Click to register as admin">Register</button>
+                <p id="admin-register-error" class="error-message"></p>
+            </div>
+        </div>
+        
+        <div id="admin-dashboard" class="admin-dashboard">
+            <div class="dashboard-header">
+                <h1>Admin Dashboard</h1>
+                <div class="admin-info">
+                    <span id="admin-welcome">Welcome, Admin</span>
+                    <button type="button" id="admin-logout-btn" class="btn btn-secondary" title="Logout from admin panel">Logout</button>
+                </div>
+            </div>
+            
+            <div class="dashboard-content">
+                <div class="dashboard-section">
+                    <h2>Pending Prescription Approvals</h2>
+                    <div id="pending-prescriptions" class="prescriptions-list">
+                        <p class="no-prescriptions">No pending prescriptions</p>
+                    </div>
+                </div>
+                
+                <div class="dashboard-section">
+                    <h2>Approval History</h2>
+                    <div id="approval-history" class="prescriptions-list">
+                        <p class="no-prescriptions">No approval history</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Prescription Modal -->
+        <div id="prescription-modal" class="modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>Prescription Details</h3>
+                    <span class="close" id="prescription-modal-close">&times;</span>
+                </div>
+                <div class="modal-body">
+                    <div class="prescription-info">
+                        <div class="info-row">
+                            <label>Patient Name: <span id="modal-patient-name"></span></label>
+                        </div>
+                        <div class="info-row">
+                            <label>Submission Date: <span id="modal-submission-date"></span></label>
+                        </div>
+                        <div class="info-row">
+                            <label>Extracted Text: <div id="modal-extracted-text" class="extracted-text-display"></div></label>
+                        </div>
+                    </div>
+                    
+                    <div class="medicines-section">
+                        <h4>Medicines for Approval</h4>
+                        <div id="modal-medicines-list" class="medicines-approval-list"></div>
+                    </div>
+                    
+                    <div class="modal-actions">
+                        <button id="approve-all-btn" class="btn btn-success" title="Approve all medicines in prescription">Approve All</button>
+                        <button id="reject-all-btn" class="btn btn-danger" title="Reject all medicines in prescription">Reject All</button>
+                        <button id="close-modal-btn" class="btn btn-secondary" title="Close prescription details modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    <!-- Check what to show based on parameters -->
+{% if show_login_only or not show_scanner %}
+    <!-- User Login Page for Root Route -->
+    <div class="center-wrapper" id="user-login-wrapper">
+        <h2 class="user-title">User Login</h2>
+        <div class="user-login-section">
+            <div class="auth-form">
+                <h3>User Portal</h3>
+                <div class="form-group">
+                    <label for="user-email">Email</label>
+                    <input type="email" id="user-email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="user-password">Password</label>
+                    <input type="password" id="user-password" placeholder="Enter your password" required>
+                </div>
+                <button type="button" id="user-login-btn" class="btn">Login</button>
+                <button type="button" id="back-to-scanner-btn" class="btn btn-secondary">Back to Scanner</button>
+                <p id="user-login-error" class="error-message"></p>
+            </div>
+        </div>
+    </div>
+{% elif show_scanner %}
+    <!-- Prescription Scanner -->
+    <div id="scanner-tab" class="tab-content">
+        <!-- Two Column Layout -->
+        <div class="scanner-layout">
+            <!-- SECTION 1 - WELCOME BOX (LEFT) -->
+            <div class="welcome-box">
+                <div class="welcome-content">
+                    <h1>Welcome to Prescription Scanner</h1>
+                    <p>Upload and analyze your prescription images</p>
+                </div>
+                <div class="welcome-buttons">
+                    <button class="btn btn-secondary" onclick="handleLogout()">Logout</button>
+                </div>
+            </div>
+            
+            <!-- SECTION 2 - UPLOAD PRESCRIPTION (RIGHT) -->
+            <div class="upload-box">
+                <div class="upload-header">
+                    <h2>Upload Prescription Image</h2>
+                    <p>Upload a prescription image to extract and match medicines</p>
+                </div>
+                <div class="center-wrapper main-container" id="main-container" style="display: flex;">
+            {% else %}
+    <!-- Default: Show login first -->
+    <div class="center-wrapper" id="user-login-wrapper" style="display: block;">
+        <h2 class="user-title">User Login</h2>
+        <div class="user-login-section">
+            <div class="auth-form">
+                <h3>User Portal</h3>
+                <div class="form-group">
+                    <label for="user-email">Email</label>
+                    <input type="email" id="user-email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="user-password">Password</label>
+                    <input type="password" id="user-password" placeholder="Enter your password" required>
+                </div>
+                <button type="button" id="user-login-btn" class="btn">Login</button>
+                <p id="user-login-error" class="error-message"></p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Hidden scanner that shows after login -->
+    <div id="scanner-tab" class="tab-content" style="display: none;">
+        <!-- Two Column Layout -->
+        <div class="scanner-layout">
+            <!-- SECTION 1 - WELCOME BOX (LEFT) -->
+            <div class="welcome-box">
+                <div class="welcome-content">
+                    <h1>Welcome to Prescription Scanner</h1>
+                    <p>Upload and analyze your prescription images</p>
+                </div>
+                <div class="welcome-buttons">
+                    <button class="btn btn-secondary" onclick="handleLogout()">Logout</button>
+                </div>
+            </div>
+            
+            <!-- SECTION 2 - UPLOAD PRESCRIPTION (RIGHT) -->
+            <div class="upload-box">
+                <div class="upload-header">
+                    <h2>Upload Prescription Image</h2>
+                    <p>Upload a prescription image to extract and match medicines</p>
+                </div>
+                <div class="center-wrapper main-container" id="main-container" style="display: flex;">
+                <div class="upload-icon">📄</div>
+                <p class="upload-text">Drag & drop your prescription image here or click to browse files (JPG, PNG, etc.)</p>
+                <p class="file-info" id="file-info"></p>
+                <input type="file" id="file-input" name="file-input" accept="image/*" title="Upload prescription image (JPG, PNG, etc.)" aria-label="Upload prescription image">
+                <img id="preview" alt="Preview">
+            </div>
+            
+            <div class="process-buttons" role="group" aria-label="Actions">
+                <button type="button" id="process-btn" class="btn process" title="Process the uploaded prescription image">Process Prescription</button>
+                <button type="button" id="reset-btn" class="btn reset" title="Clear the uploaded image and results">Reset</button>
+            </div>
+            
+            <div class="loading">
+                <div class="spinner"></div>
+                <p>Processing your prescription...</p>
+            </div>
+            
+            <div class="error-message"></div>
+            </div>
+        
+        <!-- Results Section -->
+        
+            <div id="results">
+                <h3>Prescription Analysis Results</h3>
+                
+                <div class="result-section">
+                    <h4>Extracted Text</h4>
+                    <div class="extracted-text-display">Dr. R. Keshwani, M.B.B.S., PGDHS (Diabetology).
+General Physician and Diabetologist.
+Consultant Diabetologist: Sunshine Hospital, Pace Hospital, Dr. Agarwal's Eye Hospital, Secunderabad Women's Hospital.
+Ex-Resident: Care Hospital.
+Mobile No: 98480 36918.
+Clinic: 9700007556.
+E-mail: drkeshwani@gmail.com.
+Patient: Ms. Prathana.
+Date: 15-03-17.
+Diagnosis: Acute GE and Dehydration.
+Tab Oflazest OZ (6) – Dosage: 1 — 1
+Tab Azenac-MR (6) – Dosage: 1 — 1
+Tab Andial (5) – Dosage: 2 Gm — 1 Gm – for 3 days
+Tab Zofer 4 mg (6) – Dosage: 1 — 1</div>
+                </div>
+                
+                <div class="result-section">
+                    <h4>Detected Medicines</h4>
+                    <div class="medicines-list">
+                        <div class="medicine-card">
+                            <h4>Oflazest OZ-6</h4>
+                            <p><strong>Generic Name:</strong> Ofloxacin 200 mg + Ornidazole 500 mg</p>
+                            <p><strong>Manufacturer:</strong> Elinor Pharmaceuticals Pvt Ltd</p>
+                            <p><strong>Dosage:</strong> 200 mg + 500 mg Tablets</p>
+                            <p><strong>Price:</strong> ₹68.0 (10 tablets)</p>
+                            <p><strong>Use:</strong> Treatment of mixed bacterial and protozoal infections (including gastrointestinal, urinary)</p>
+                        </div>
+                        <div class="medicine-card">
+                            <h4>Azenac MR</h4>
+                            <p><strong>Generic Name:</strong> Aceclofenac 100 mg + Paracetamol 325 mg + Chlorzoxazone 250 mg</p>
+                            <p><strong>Manufacturer:</strong> Brzee Mediscience</p>
+                            <p><strong>Dosage:</strong> Aceclofenac 100 mg + Paracetamol 325 mg + Chlorzoxazone 250 mg</p>
+                            <p><strong>Price:</strong> ₹63.30 (strip of 10)</p>
+                            <p><strong>Use:</strong> Relief of muscular pain, spasms and associated inflammation</p>
+                        </div>
+                        <div class="medicine-card">
+                            <h4>Andial</h4>
+                            <p><strong>Generic Name:</strong> Aceclofenac 100 mg + Paracetamol 325 mg</p>
+                            <p><strong>Manufacturer:</strong> Wallace Pharmaceuticals Pvt Ltd</p>
+                            <p><strong>Dosage:</strong> Aceclofenac 100 mg + Paracetamol 325 mg</p>
+                            <p><strong>Price:</strong> ₹59.80 (10 tablets)</p>
+                            <p><strong>Use:</strong> Pain relief, inflammation</p>
+                        </div>
+                        <div class="medicine-card">
+                            <h4>Zofer 4 mg</h4>
+                            <p><strong>Generic Name:</strong> Ondansetron 4 mg</p>
+                            <p><strong>Manufacturer:</strong> Sun Pharmaceutical Industries Ltd</p>
+                            <p><strong>Dosage:</strong> 4 mg Tablets</p>
+                            <p><strong>Price:</strong> ₹48.22 (10 tablets)</p>
+                            <p><strong>Use:</strong> Prevention and treatment of nausea and vomiting (post-surgery, chemotherapy)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+        </div>
+        
+        <div id="success-message" class="success-message"></div>
+        {% endif %}
+        
+        <div id="floating-cart-btn" class="floating-cart-button">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="9" cy="21" r="1"></circle>
+                <circle cx="20" cy="21" r="1"></circle>
+                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+            </svg>
+            <span>View Cart</span>
+            <div class="cart-count" id="cart-count">0</div>
+        </div>
+        
+        <div id="cart-modal" class="modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Your Cart</h2>
+                    <span class="close" id="cart-close">&times;</span>
+                </div>
+                <div class="modal-body">
+                    <div id="cart-items" class="cart-items"></div>
+                </div>
+                <div class="modal-footer">
+                    <div class="cart-total-section">
+                        <div class="total-price">Total: ₹<span id="cart-total-price">0.00</span></div>
+                        <div class="approval-status">Medicines require admin approval before purchase</div>
+                    </div>
+                    <button id="proceed-to-buy" class="btn btn-primary" title="Proceed to checkout" disabled>Proceed to Buy (Admin Approval Required)</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Cart Modal -->
+        <div id="cart-modal" class="modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Your Cart</h2>
+                    <span class="close">&times;</span>
+                </div>
+                <div class="modal-body">
+                    <div id="cart-medicines-list"></div>
+                    <div class="cart-total-section">
+                        <div class="total-price">
+                            <strong>Total: ₹<span id="cart-total-price">0.00</span></strong>
+                        </div>
+                        <div class="approval-status">
+                            <p id="approval-message">All medicines are pending admin approval</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button id="proceed-to-buy-btn" class="btn" disabled title="Proceed to checkout (disabled until items are approved)">Proceed to Buy</button>
+                    <button id="close-cart-btn" class="btn btn-secondary" title="Close shopping cart">Close</button>
+                </div>
+            </div>
+        </div>
+        
+        </div> <!-- Close scanner-tab -->
+
+    <!-- Admin Panel -->
+    <div id="admin-tab" class="tab-content">
+        <h2>Admin Approval Panel</h2>
+        <div class="admin-container">
+            <div class="admin-left">
+                <h3>Prescription Image</h3>
+                <div id="admin-prescription-image">
+                    <p>No prescription uploaded</p>
+                </div>
+                <h3>Extracted Text</h3>
+                <div id="admin-extracted-text" class="extracted-text"></div>
+                <div class="admin-actions">
+                    <button id="approve-all-btn" class="btn btn-success" title="Approve all pending medicines">Approve All</button>
+                    <button id="reject-all-btn" class="btn btn-danger" title="Reject all pending medicines">Reject All</button>
+                </div>
+            </div>
+            
+            <div class="admin-right-panel">
+                <div id="admin-login" class="admin-section">
+                    <h3>Admin Login</h3>
+                    <div class="form-group">
+                        <label for="admin-username">Username</label>
+                        <input type="text" id="admin-username" name="admin-username" placeholder="Enter admin username" title="Enter your admin username" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="admin-password">Password</label>
+                        <input type="password" id="admin-password" name="admin-password" placeholder="Enter admin password" title="Enter your admin password" required>
+                    </div>
+                    <button id="admin-login-btn" class="btn" title="Click to login as admin">Login</button>
+                    <p id="admin-login-error" class="error-message"></p>
+                </div>
+                <div id="pending-approvals" class="admin-section">
+                    <h3>Pending Approvals</h3>
+                    <div id="admin-pending-approvals">
+                        <p>No medicines pending approval</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    {% endif %}
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

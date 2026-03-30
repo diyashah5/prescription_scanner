@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>OCR Test</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; margin-top: 50px; }
+        .container { max-width: 600px; margin: 0 auto; padding: 20px; border: 1px solid #ccc; border-radius: 8px; }
+        input[type="file"] { margin: 20px 0; }
+        button { padding: 10px 20px; font-size: 16px; cursor: pointer; }
+        #result { margin-top: 20px; padding: 10px; border: 1px dashed #ddd; background-color: #f9f9f9; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>OCR Text Only Test</h1>
+        <input type="file" id="prescriptionFile" accept="image/*">
+        <button onclick="testOCR()">Scan Text</button>
+        <div id="result"></div>
+    </div>
+
+    <script>
+        async function testOCR() {
+            const fileInput = document.getElementById('prescriptionFile');
+            const resultDiv = document.getElementById('result');
+
+            if (!fileInput.files[0]) {
+                resultDiv.textContent = 'Please select an image.';
+                return;
+            }
+
+            resultDiv.textContent = 'Scanning...';
+
+            const formData = new FormData();
+            formData.append('file', fileInput.files[0]);
+
+            try {
+                // This call uses your new, simplified endpoint
+                const response = await fetch('/scan_text_only', {
+                    method: 'POST',
+                    body: formData
+                });
+                
+                const data = await response.json();
+                
+                if (response.ok) {
+                    resultDiv.textContent = 'OCR Result: ' + data.ocr_result;
+                } else {
+                    resultDiv.textContent = 'Error: ' + (data.message || 'Unknown error');
+                }
+            } catch (error) {
+                resultDiv.textContent = 'Failed to connect to the server.';
+                console.error('Error:', error);
+            }
+        }
+    </script>
+</body>
+</html>

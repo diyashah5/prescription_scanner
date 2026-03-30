@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prescription Scanner</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <link rel="stylesheet" href="/static/user-portal-styles.css">
+</head>
+<body>
+    <div class="user-container">
+        <h1 class="portal-heading">User Panel</h1>
+        <div class="user-card">
+            <div class="tabs">
+                <button class="tab active" data-auth="login">LOGIN</button>
+                <button class="tab" data-auth="register">REGISTER</button>
+            </div>
+            <div id="login-form" class="form-content">
+                <h2 class="form-title">User Portal</h2>
+                <label>Email</label>
+                <input type="email" id="user-email" placeholder="Enter your email">
+                <label>Password</label>
+                <input type="password" id="user-password" placeholder="Enter password">
+                <button class="login-btn" id="user-login-btn">LOGIN</button>
+                <p id="user-login-error" class="error-message" style="display:none;"></p>
+            </div>
+            <div id="register-form" class="form-content" style="display:none;">
+                <h2 class="form-title">User Registration</h2>
+                <label>Full Name</label>
+                <input type="text" id="reg-fullname" placeholder="Enter your full name">
+                <label>Email</label>
+                <input type="email" id="reg-email" placeholder="Enter your email">
+                <label>Password</label>
+                <input type="password" id="reg-password" placeholder="Enter password">
+                <button class="login-btn" id="user-register-btn">REGISTER</button>
+                <p id="user-register-error" class="error-message" style="display:none;"></p>
+            </div>
+        </div>
+    </div>
+    <script src="/static/script.js"></script>
+    <script src="/static/fast-login.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <link rel="stylesheet" href="/static/admin-styles.css">
+</head>
+<body data-admin-mode="true">
+    <div class="center-wrapper" id="admin-center-wrapper">
+        <h2 class="admin-title" id="admin-title">Admin Panel</h2>
+        <div class="admin-login-section" id="admin-login-section">
+            <div class="auth-tabs">
+                <button class="auth-tab-btn active" data-auth="admin-login">Admin Login</button>
+                <button class="auth-tab-btn" data-auth="admin-register">Register</button>
+            </div>
+            <div id="admin-login-form" class="auth-form">
+                <h3>Admin Portal</h3>
+                <div class="form-group">
+                    <label for="admin-email">Email</label>
+                    <input type="email" id="admin-email" placeholder="Enter admin email">
+                </div>
+                <div class="form-group">
+                    <label for="admin-login-password">Password</label>
+                    <input type="password" id="admin-login-password" placeholder="Enter admin password">
+                </div>
+                <button id="admin-login-btn" class="btn">Login</button>
+                <p id="admin-login-error" class="error-message" style="display:none;"></p>
+            </div>
+            <div id="admin-register-form" class="auth-form" style="display:none;">
+                <h3>Admin Registration</h3>
+                <div class="form-group">
+                    <label for="admin-reg-email">Email</label>
+                    <input type="email" id="admin-reg-email" placeholder="Enter admin email">
+                </div>
+                <div class="form-group">
+                    <label for="admin-reg-password">Password</label>
+                    <input type="password" id="admin-reg-password" placeholder="Enter admin password">
+                </div>
+                <button id="admin-register-btn" class="btn">Register</button>
+                <p id="admin-register-error" class="error-message" style="display:none;"></p>
+            </div>
+        </div>
+    </div>
+    <script src="/static/script.js"></script>
+    <script src="/static/admin-login-fix.js"></script>
+</body>
+</html>

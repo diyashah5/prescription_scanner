@@ -1,0 +1,602 @@
+[
+  {
+    "user_id": 0,
+    "items": [
+      {
+        "medicine_name": "Acenocoumarol Tablets IP 2 Mg",
+        "brand_names": "Nan",
+        "price": 36.0,
+        "description": "nan",
+        "prescription_id": "781ffc44-2c2d-4c63-9b5f-37e7a94c619a",
+        "added_time": "2025-11-04T17:01:44.607692"
+      },
+      {
+        "medicine_name": "Acenocoumarol Tablets IP 2 Mg",
+        "brand_names": "Nan",
+        "price": 36.0,
+        "description": "nan",
+        "prescription_id": "4bcab4c2-3841-4875-bd31-a6b41122be9e",
+        "added_time": "2025-11-04T17:02:08.591298"
+      },
+      {
+        "medicine_name": "Inosine Pranobex Tablets 500 Mg",
+        "brand_names": "Nan",
+        "price": 290.0,
+        "description": "nan",
+        "prescription_id": "b18e3d29-93ea-47e4-b831-2ae78223ac76",
+        "added_time": "2025-11-04T17:10:33.773125"
+      },
+      {
+        "medicine_name": "Chlorpromazine Tablets IP 100 Mg",
+        "brand_names": "Nan",
+        "price": 6.6,
+        "description": "nan",
+        "prescription_id": "b18e3d29-93ea-47e4-b831-2ae78223ac76",
+        "added_time": "2025-11-04T17:10:33.773140"
+      },
+      {
+        "medicine_name": "Levofloxacin Eye Drops 0.5 % W/V",
+        "brand_names": "Tavanic",
+        "price": 25.0,
+        "description": "Bacterial infections (respiratory, urinary, skin)",
+        "prescription_id": "b18e3d29-93ea-47e4-b831-2ae78223ac76",
+        "added_time": "2025-11-04T17:10:33.773145"
+      },
+      {
+        "medicine_name": "Levofloxacin Infusion IP 500 Mg Per 100 Ml",
+        "brand_names": "Tavanic",
+        "price": 36.0,
+        "description": "Bacterial infections (respiratory, urinary, skin)",
+        "prescription_id": "b18e3d29-93ea-47e4-b831-2ae78223ac76",
+        "added_time": "2025-11-04T17:10:33.773149"
+      },
+      {
+        "medicine_name": "Levofloxacin Tablets IP 250Mg",
+        "brand_names": "Tavanic",
+        "price": 18.0,
+        "description": "Bacterial infections (respiratory, urinary, skin)",
+        "prescription_id": "b18e3d29-93ea-47e4-b831-2ae78223ac76",
+        "added_time": "2025-11-04T17:10:33.773151"
+      },
+      {
+        "medicine_name": "Levofloxacin Tablets IP 500Mg",
+        "brand_names": "Tavanic",
+        "price": 33.0,
+        "description": "Bacterial infections (respiratory, urinary, skin)",
+        "prescription_id": "b18e3d29-93ea-47e4-b831-2ae78223ac76",
+        "added_time": "2025-11-04T17:10:33.773154"
+      },
+      {
+        "medicine_name": "Lecithin Capsules 1000Mg",
+        "brand_names": "Nan",
+        "price": 60.0,
+        "description": "nan",
+        "prescription_id": "b18e3d29-93ea-47e4-b831-2ae78223ac76",
+        "added_time": "2025-11-04T17:10:33.773157"
+      },
+      {
+        "medicine_name": "Chlorzoxazone 500Mg, Diclofenac 50Mg And Paracetamol 325Mg Tablets",
+        "brand_names": "Voveran",
+        "price": 25.0,
+        "description": "Pain relief, inflammation, arthritis",
+        "prescription_id": "b18e3d29-93ea-47e4-b831-2ae78223ac76",
+        "added_time": "2025-11-04T17:10:33.773160"
+      },
+      {
+        "medicine_name": "Diclofenac 1.16%W/W, Linceed Oil 3%W/W, Methyl Salicylate 10%W/W And Menthol 5%W/W Gel",
+        "brand_names": "Voveran",
+        "price": 24.0,
+        "description": "Pain relief, inflammation, arthritis",
+        "prescription_id": "b18e3d29-93ea-47e4-b831-2ae78223ac76",
+        "added_time": "2025-11-04T17:10:33.773162"
+      },
+      {
+        "medicine_name": "Diclofenac 200Mg Transdermal Patch",
+        "brand_names": "Voveran",
+        "price": 0.0,
+        "description": "Pain relief, inflammation, arthritis",
+        "prescription_id": "b18e3d29-93ea-47e4-b831-2ae78223ac76",
+        "added_time": "2025-11-04T17:10:33.773165"
+      },
+      {
+        "medicine_name": "Diclofenac Diethylamine 1.16% W/W, Sesame Oil 2.5% W/W, Linseed Oil 0.5% W/W, Methyl Salicylate 10% W/W & Menthol 5% W/W Gel",
+        "brand_names": "Voveran",
+        "price": 0.0,
+        "description": "Pain relief, inflammation, arthritis",
+        "prescription_id": "b18e3d29-93ea-47e4-b831-2ae78223ac76",
+        "added_time": "2025-11-04T17:10:33.773168"
+      },
+      {
+        "medicine_name": "Diclofenac Diethylamine 1.16% W/W, Sesame Oil 2.50% W/W, Linseed Oil 0.50% W/W, Methylsalicylate 10% W/W And Menthol 5% W/W Gel",
+        "brand_names": "Voveran",
+        "price": 75.0,
+        "description": "Pain relief, inflammation, arthritis",
+        "prescription_id": "b18e3d29-93ea-47e4-b831-2ae78223ac76",
+        "added_time": "2025-11-04T17:10:33.773171"
+      },
+      {
+        "medicine_name": "Diclofenac Diethylamine 1.16% W/W, Thiocholchicoside 0.125% W/W, Linseed Oil 3% W/W, Methylsalicylate 10% W/W And Menthol 5% W/W Gel",
+        "brand_names": "Voveran",
+        "price": 50.0,
+        "description": "Pain relief, inflammation, arthritis",
+        "prescription_id": "b18e3d29-93ea-47e4-b831-2ae78223ac76",
+        "added_time": "2025-11-04T17:10:33.773173"
+      },
+      {
+        "medicine_name": "Diclofenac Dithylamine 1.16%W/W, Linseed Oil 3%W/W, Methyl Salicylate 10%W/W And Menthol 5%W/W Spray",
+        "brand_names": "Voveran",
+        "price": 55.0,
+        "description": "Pain relief, inflammation, arthritis",
+        "prescription_id": "b18e3d29-93ea-47e4-b831-2ae78223ac76",
+        "added_time": "2025-11-04T17:10:33.773176"
+      },
+      {
+        "medicine_name": "Diclofenac Gastro-Resistant Tablets IP 50 Mg",
+        "brand_names": "Voveran",
+        "price": 5.5,
+        "description": "Pain relief, inflammation, arthritis",
+        "prescription_id": "b18e3d29-93ea-47e4-b831-2ae78223ac76",
+        "added_time": "2025-11-04T17:10:33.773179"
+      },
+      {
+        "medicine_name": "Diclofenac Gel IP 1.16%W/W (Diclofenac Diethylamine)",
+        "brand_names": "Voveran",
+        "price": 12.0,
+        "description": "Pain relief, inflammation, arthritis",
+        "prescription_id": "b18e3d29-93ea-47e4-b831-2ae78223ac76",
+        "added_time": "2025-11-04T17:10:33.773182"
+      },
+      {
+        "medicine_name": "Diclofenac Potassium 50Mg And Metaxalone 400Mg Tablets",
+        "brand_names": "Voveran",
+        "price": 50.0,
+        "description": "Pain relief, inflammation, arthritis",
+        "prescription_id": "b18e3d29-93ea-47e4-b831-2ae78223ac76",
+        "added_time": "2025-11-04T17:10:33.773185"
+      },
+      {
+        "medicine_name": "Diclofenac Potassium 50Mg, Paracetamol 325Mg And Serratiopeptidase 10Mg Tablets",
+        "brand_names": "Voveran",
+        "price": 19.8,
+        "description": "Pain relief, inflammation, arthritis",
+        "prescription_id": "b18e3d29-93ea-47e4-b831-2ae78223ac76",
+        "added_time": "2025-11-04T17:10:33.773187"
+      },
+      {
+        "medicine_name": "Diclofenac Prolonged Release Tablets IP 75 Mg",
+        "brand_names": "Voveran",
+        "price": 10.0,
+        "description": "Pain relief, inflammation, arthritis",
+        "prescription_id": "b18e3d29-93ea-47e4-b831-2ae78223ac76",
+        "added_time": "2025-11-04T17:10:33.773195"
+      },
+      {
+        "medicine_name": "Diclofenac Sodium 2% W/V, Methyl Salicylate 10% W/V, Menthol 5%, Absolute Alcohol 10% V/V Spray",
+        "brand_names": "Voveran",
+        "price": 0.0,
+        "description": "Pain relief, inflammation, arthritis",
+        "prescription_id": "b18e3d29-93ea-47e4-b831-2ae78223ac76",
+        "added_time": "2025-11-04T17:10:33.773198"
+      },
+      {
+        "medicine_name": "Diclofenac Sodium 50Mg And Paracetamol 325Mg Tablets IP",
+        "brand_names": "Voveran",
+        "price": 9.9,
+        "description": "Pain relief, inflammation, arthritis",
+        "prescription_id": "b18e3d29-93ea-47e4-b831-2ae78223ac76",
+        "added_time": "2025-11-04T17:10:33.773201"
+      },
+      {
+        "medicine_name": "Diclofenac Sodium 50Mg And Thiocolchicoside 4Mg Tablets",
+        "brand_names": "Voveran",
+        "price": 47.0,
+        "description": "Pain relief, inflammation, arthritis",
+        "prescription_id": "b18e3d29-93ea-47e4-b831-2ae78223ac76",
+        "added_time": "2025-11-04T17:10:33.773203"
+      },
+      {
+        "medicine_name": "Diclofenac Sodium 50Mg And Thiocolchicoside 8Mg Tablets",
+        "brand_names": "Voveran",
+        "price": 60.0,
+        "description": "Pain relief, inflammation, arthritis",
+        "prescription_id": "b18e3d29-93ea-47e4-b831-2ae78223ac76",
+        "added_time": "2025-11-04T17:10:33.773206"
+      },
+      {
+        "medicine_name": "Diclofenac Sodium Injection IP 25Mg Per Ml",
+        "brand_names": "Voveran",
+        "price": 4.0,
+        "description": "Pain relief, inflammation, arthritis",
+        "prescription_id": "b18e3d29-93ea-47e4-b831-2ae78223ac76",
+        "added_time": "2025-11-04T17:10:33.773209"
+      },
+      {
+        "medicine_name": "Diclofenac Sodium Prolonged Release Tablets IP 100 Mg",
+        "brand_names": "Voveran",
+        "price": 12.1,
+        "description": "Pain relief, inflammation, arthritis",
+        "prescription_id": "b18e3d29-93ea-47e4-b831-2ae78223ac76",
+        "added_time": "2025-11-04T17:10:33.773212"
+      },
+      {
+        "medicine_name": "Diclofenac Sodium Suppositories 100Mg",
+        "brand_names": "Voveran",
+        "price": 0.0,
+        "description": "Pain relief, inflammation, arthritis",
+        "prescription_id": "b18e3d29-93ea-47e4-b831-2ae78223ac76",
+        "added_time": "2025-11-04T17:10:33.773214"
+      },
+      {
+        "medicine_name": "Serratiopeptidase 10Mg And Diclofenac Sodium 50Mg Tablets",
+        "brand_names": "Voveran",
+        "price": 15.4,
+        "description": "Pain relief, inflammation, arthritis",
+        "prescription_id": "b18e3d29-93ea-47e4-b831-2ae78223ac76",
+        "added_time": "2025-11-04T17:10:33.773217"
+      },
+      {
+        "medicine_name": "Tolperisone Hydrochloride 150Mg And Diclofenac Sodium 50Mg Tablets",
+        "brand_names": "Voveran",
+        "price": 20.0,
+        "description": "Pain relief, inflammation, arthritis",
+        "prescription_id": "b18e3d29-93ea-47e4-b831-2ae78223ac76",
+        "added_time": "2025-11-04T17:10:33.773220"
+      },
+      {
+        "medicine_name": "Tramadol Hydrochloride (IR) 50Mg And Diclofenac Sodium (SR) 75Mg Tablets",
+        "brand_names": "Voveran",
+        "price": 20.0,
+        "description": "Pain relief, inflammation, arthritis",
+        "prescription_id": "b18e3d29-93ea-47e4-b831-2ae78223ac76",
+        "added_time": "2025-11-04T17:10:33.773223"
+      },
+      {
+        "medicine_name": "Trypsin 48Mg, Bromelain 90Mg, Rutoside Trihydrate 100Mg And Diclofenac Sodium 50Mg Tablets",
+        "brand_names": "Voveran",
+        "price": 50.0,
+        "description": "Pain relief, inflammation, arthritis",
+        "prescription_id": "b18e3d29-93ea-47e4-b831-2ae78223ac76",
+        "added_time": "2025-11-04T17:10:33.773225"
+      },
+      {
+        "medicine_name": "Selexipag Tablets 200Mcg",
+        "brand_names": "Nan",
+        "price": 420.0,
+        "description": "nan",
+        "prescription_id": "301dbadd-7385-41c9-a6e0-71ab101d6525",
+        "added_time": "2025-11-04T17:18:49.291438"
+      },
+      {
+        "medicine_name": "Cinnarizine 20Mg And Domperidone 15Mg Tablet",
+        "brand_names": "Domstal",
+        "price": 10.0,
+        "description": "Nausea, vomiting, gastric motility",
+        "prescription_id": "301dbadd-7385-41c9-a6e0-71ab101d6525",
+        "added_time": "2025-11-04T17:18:49.291449"
+      },
+      {
+        "medicine_name": "Domperidone 10Mg And Paracetamol 325Mg Tablets",
+        "brand_names": "Domstal",
+        "price": 0.0,
+        "description": "Nausea, vomiting, gastric motility",
+        "prescription_id": "301dbadd-7385-41c9-a6e0-71ab101d6525",
+        "added_time": "2025-11-04T17:18:49.291454"
+      },
+      {
+        "medicine_name": "Domperidone Suspension IP 5Mg Per 5Ml",
+        "brand_names": "Domstal",
+        "price": 13.0,
+        "description": "Nausea, vomiting, gastric motility",
+        "prescription_id": "301dbadd-7385-41c9-a6e0-71ab101d6525",
+        "added_time": "2025-11-04T17:18:49.291456"
+      },
+      {
+        "medicine_name": "Domperidone Tablets IP 10 Mg",
+        "brand_names": "Domstal",
+        "price": 4.4,
+        "description": "Nausea, vomiting, gastric motility",
+        "prescription_id": "301dbadd-7385-41c9-a6e0-71ab101d6525",
+        "added_time": "2025-11-04T17:18:49.291459"
+      },
+      {
+        "medicine_name": "Esomeprazole 40Mg (Enteric-Coated) And Domperidone 30Mg (Sustained Release) Capsules",
+        "brand_names": "Domstal",
+        "price": 22.0,
+        "description": "Nausea, vomiting, gastric motility",
+        "prescription_id": "301dbadd-7385-41c9-a6e0-71ab101d6525",
+        "added_time": "2025-11-04T17:18:49.291461"
+      },
+      {
+        "medicine_name": "Ilaprazole (Gastro-Resistant) 10Mg And Domperidone (Prolonged Release) 30Mg Capsules",
+        "brand_names": "Domstal",
+        "price": 35.0,
+        "description": "Nausea, vomiting, gastric motility",
+        "prescription_id": "301dbadd-7385-41c9-a6e0-71ab101d6525",
+        "added_time": "2025-11-04T17:18:49.291464"
+      },
+      {
+        "medicine_name": "Naproxen 250 Mg And Domperidone 10 Mg Tablet",
+        "brand_names": "Domstal",
+        "price": 30.0,
+        "description": "Nausea, vomiting, gastric motility",
+        "prescription_id": "301dbadd-7385-41c9-a6e0-71ab101d6525",
+        "added_time": "2025-11-04T17:18:49.291466"
+      },
+      {
+        "medicine_name": "Naproxen 500 Mg And Domperidone 10 Mg Tablet",
+        "brand_names": "Domstal",
+        "price": 52.0,
+        "description": "Nausea, vomiting, gastric motility",
+        "prescription_id": "301dbadd-7385-41c9-a6e0-71ab101d6525",
+        "added_time": "2025-11-04T17:18:49.291468"
+      },
+      {
+        "medicine_name": "Omeprazole 20Mg And Domperidone 10Mg Capsules IP",
+        "brand_names": "Domstal",
+        "price": 11.0,
+        "description": "Nausea, vomiting, gastric motility",
+        "prescription_id": "301dbadd-7385-41c9-a6e0-71ab101d6525",
+        "added_time": "2025-11-04T17:18:49.291471"
+      },
+      {
+        "medicine_name": "Omeprazole Gastro-Resistant 20Mg And Domperidone Sustained Release 30Mg Capsules",
+        "brand_names": "Domstal",
+        "price": 27.5,
+        "description": "Nausea, vomiting, gastric motility",
+        "prescription_id": "301dbadd-7385-41c9-a6e0-71ab101d6525",
+        "added_time": "2025-11-04T17:18:49.291476"
+      },
+      {
+        "medicine_name": "Pantoprazole 20Mg (Gastro-Resistant) And Domperidone 10Mg (Prolonged Release) Capsules IP",
+        "brand_names": "Domstal",
+        "price": 20.0,
+        "description": "Nausea, vomiting, gastric motility",
+        "prescription_id": "301dbadd-7385-41c9-a6e0-71ab101d6525",
+        "added_time": "2025-11-04T17:18:49.291479"
+      },
+      {
+        "medicine_name": "Pantoprazole 40Mg (Gastro-Resistant) And Domperidone 30Mg (Prolonged Release) Capsules IP",
+        "brand_names": "Domstal",
+        "price": 22.0,
+        "description": "Nausea, vomiting, gastric motility",
+        "prescription_id": "301dbadd-7385-41c9-a6e0-71ab101d6525",
+        "added_time": "2025-11-04T17:18:49.291481"
+      },
+      {
+        "medicine_name": "Pantoprazole 40Mg And Domperidone 10Mg Capsules",
+        "brand_names": "Domstal",
+        "price": 0.0,
+        "description": "Nausea, vomiting, gastric motility",
+        "prescription_id": "301dbadd-7385-41c9-a6e0-71ab101d6525",
+        "added_time": "2025-11-04T17:18:49.291483"
+      },
+      {
+        "medicine_name": "Rabeprazole 20Mg (Enteric Coated) And Domperidone 30Mg (Sustained Release) Capsules",
+        "brand_names": "Domstal",
+        "price": 18.0,
+        "description": "Nausea, vomiting, gastric motility",
+        "prescription_id": "301dbadd-7385-41c9-a6e0-71ab101d6525",
+        "added_time": "2025-11-04T17:18:49.291486"
+      },
+      {
+        "medicine_name": "Rabeprazole 20Mg And Domperidone 10Mg Capsules",
+        "brand_names": "Domstal",
+        "price": 22.0,
+        "description": "Nausea, vomiting, gastric motility",
+        "prescription_id": "301dbadd-7385-41c9-a6e0-71ab101d6525",
+        "added_time": "2025-11-04T17:18:49.291488"
+      },
+      {
+        "medicine_name": "Ranitidine 150Mg And Domperidone 10Mg Tablets",
+        "brand_names": "Domstal",
+        "price": 15.0,
+        "description": "Nausea, vomiting, gastric motility",
+        "prescription_id": "301dbadd-7385-41c9-a6e0-71ab101d6525",
+        "added_time": "2025-11-04T17:18:49.291490"
+      },
+      {
+        "medicine_name": "Selexipag Tablets 200Mcg",
+        "brand_names": "Nan",
+        "price": 420.0,
+        "description": "nan",
+        "prescription_id": "9cd26dfd-24c1-477f-9d6a-f6eeb99ed983",
+        "added_time": "2025-11-04T17:34:57.485200"
+      },
+      {
+        "medicine_name": "Cinnarizine 20Mg And Domperidone 15Mg Tablet",
+        "brand_names": "Domstal",
+        "price": 10.0,
+        "description": "Nausea, vomiting, gastric motility",
+        "prescription_id": "9cd26dfd-24c1-477f-9d6a-f6eeb99ed983",
+        "added_time": "2025-11-04T17:34:57.485210"
+      },
+      {
+        "medicine_name": "Domperidone 10Mg And Paracetamol 325Mg Tablets",
+        "brand_names": "Domstal",
+        "price": 0.0,
+        "description": "Nausea, vomiting, gastric motility",
+        "prescription_id": "9cd26dfd-24c1-477f-9d6a-f6eeb99ed983",
+        "added_time": "2025-11-04T17:34:57.485213"
+      },
+      {
+        "medicine_name": "Domperidone Suspension IP 5Mg Per 5Ml",
+        "brand_names": "Domstal",
+        "price": 13.0,
+        "description": "Nausea, vomiting, gastric motility",
+        "prescription_id": "9cd26dfd-24c1-477f-9d6a-f6eeb99ed983",
+        "added_time": "2025-11-04T17:34:57.485215"
+      },
+      {
+        "medicine_name": "Domperidone Tablets IP 10 Mg",
+        "brand_names": "Domstal",
+        "price": 4.4,
+        "description": "Nausea, vomiting, gastric motility",
+        "prescription_id": "9cd26dfd-24c1-477f-9d6a-f6eeb99ed983",
+        "added_time": "2025-11-04T17:34:57.485218"
+      },
+      {
+        "medicine_name": "Esomeprazole 40Mg (Enteric-Coated) And Domperidone 30Mg (Sustained Release) Capsules",
+        "brand_names": "Domstal",
+        "price": 22.0,
+        "description": "Nausea, vomiting, gastric motility",
+        "prescription_id": "9cd26dfd-24c1-477f-9d6a-f6eeb99ed983",
+        "added_time": "2025-11-04T17:34:57.485220"
+      },
+      {
+        "medicine_name": "Ilaprazole (Gastro-Resistant) 10Mg And Domperidone (Prolonged Release) 30Mg Capsules",
+        "brand_names": "Domstal",
+        "price": 35.0,
+        "description": "Nausea, vomiting, gastric motility",
+        "prescription_id": "9cd26dfd-24c1-477f-9d6a-f6eeb99ed983",
+        "added_time": "2025-11-04T17:34:57.485223"
+      },
+      {
+        "medicine_name": "Naproxen 250 Mg And Domperidone 10 Mg Tablet",
+        "brand_names": "Domstal",
+        "price": 30.0,
+        "description": "Nausea, vomiting, gastric motility",
+        "prescription_id": "9cd26dfd-24c1-477f-9d6a-f6eeb99ed983",
+        "added_time": "2025-11-04T17:34:57.485225"
+      },
+      {
+        "medicine_name": "Naproxen 500 Mg And Domperidone 10 Mg Tablet",
+        "brand_names": "Domstal",
+        "price": 52.0,
+        "description": "Nausea, vomiting, gastric motility",
+        "prescription_id": "9cd26dfd-24c1-477f-9d6a-f6eeb99ed983",
+        "added_time": "2025-11-04T17:34:57.485228"
+      },
+      {
+        "medicine_name": "Omeprazole 20Mg And Domperidone 10Mg Capsules IP",
+        "brand_names": "Domstal",
+        "price": 11.0,
+        "description": "Nausea, vomiting, gastric motility",
+        "prescription_id": "9cd26dfd-24c1-477f-9d6a-f6eeb99ed983",
+        "added_time": "2025-11-04T17:34:57.485230"
+      },
+      {
+        "medicine_name": "Omeprazole Gastro-Resistant 20Mg And Domperidone Sustained Release 30Mg Capsules",
+        "brand_names": "Domstal",
+        "price": 27.5,
+        "description": "Nausea, vomiting, gastric motility",
+        "prescription_id": "9cd26dfd-24c1-477f-9d6a-f6eeb99ed983",
+        "added_time": "2025-11-04T17:34:57.485233"
+      },
+      {
+        "medicine_name": "Pantoprazole 20Mg (Gastro-Resistant) And Domperidone 10Mg (Prolonged Release) Capsules IP",
+        "brand_names": "Domstal",
+        "price": 20.0,
+        "description": "Nausea, vomiting, gastric motility",
+        "prescription_id": "9cd26dfd-24c1-477f-9d6a-f6eeb99ed983",
+        "added_time": "2025-11-04T17:34:57.485235"
+      },
+      {
+        "medicine_name": "Pantoprazole 40Mg (Gastro-Resistant) And Domperidone 30Mg (Prolonged Release) Capsules IP",
+        "brand_names": "Domstal",
+        "price": 22.0,
+        "description": "Nausea, vomiting, gastric motility",
+        "prescription_id": "9cd26dfd-24c1-477f-9d6a-f6eeb99ed983",
+        "added_time": "2025-11-04T17:34:57.485237"
+      },
+      {
+        "medicine_name": "Pantoprazole 40Mg And Domperidone 10Mg Capsules",
+        "brand_names": "Domstal",
+        "price": 0.0,
+        "description": "Nausea, vomiting, gastric motility",
+        "prescription_id": "9cd26dfd-24c1-477f-9d6a-f6eeb99ed983",
+        "added_time": "2025-11-04T17:34:57.485240"
+      },
+      {
+        "medicine_name": "Rabeprazole 20Mg (Enteric Coated) And Domperidone 30Mg (Sustained Release) Capsules",
+        "brand_names": "Domstal",
+        "price": 18.0,
+        "description": "Nausea, vomiting, gastric motility",
+        "prescription_id": "9cd26dfd-24c1-477f-9d6a-f6eeb99ed983",
+        "added_time": "2025-11-04T17:34:57.485242"
+      },
+      {
+        "medicine_name": "Rabeprazole 20Mg And Domperidone 10Mg Capsules",
+        "brand_names": "Domstal",
+        "price": 22.0,
+        "description": "Nausea, vomiting, gastric motility",
+        "prescription_id": "9cd26dfd-24c1-477f-9d6a-f6eeb99ed983",
+        "added_time": "2025-11-04T17:34:57.485244"
+      },
+      {
+        "medicine_name": "Ranitidine 150Mg And Domperidone 10Mg Tablets",
+        "brand_names": "Domstal",
+        "price": 15.0,
+        "description": "Nausea, vomiting, gastric motility",
+        "prescription_id": "9cd26dfd-24c1-477f-9d6a-f6eeb99ed983",
+        "added_time": "2025-11-04T17:34:57.485247"
+      },
+      {
+        "medicine_name": "Atorvastatin 10Mg And Clopidogrel 75Mg Capsules",
+        "brand_names": "Clopilet",
+        "price": 38.5,
+        "description": "Prevents blood clots after heart attack/stroke",
+        "prescription_id": "65aaf1b5-9988-4411-bcbc-8f68a59ca887",
+        "added_time": "2025-11-04T22:51:36.565726"
+      },
+      {
+        "medicine_name": "Atorvastatin 10Mg, Aspirin 75Mg And Clopidogrel 75Mg Capsules",
+        "brand_names": "Clopilet",
+        "price": 38.0,
+        "description": "Prevents blood clots after heart attack/stroke",
+        "prescription_id": "65aaf1b5-9988-4411-bcbc-8f68a59ca887",
+        "added_time": "2025-11-04T22:51:36.565743"
+      },
+      {
+        "medicine_name": "Atorvastatin 20Mg And Clopidogrel 75Mg Capsules",
+        "brand_names": "Clopilet",
+        "price": 38.5,
+        "description": "Prevents blood clots after heart attack/stroke",
+        "prescription_id": "65aaf1b5-9988-4411-bcbc-8f68a59ca887",
+        "added_time": "2025-11-04T22:51:36.565750"
+      },
+      {
+        "medicine_name": "Atorvastatin 20Mg, Clopidogrel 75Mg And Aspirin 75Mg Capsules",
+        "brand_names": "Clopilet",
+        "price": 44.0,
+        "description": "Prevents blood clots after heart attack/stroke",
+        "prescription_id": "65aaf1b5-9988-4411-bcbc-8f68a59ca887",
+        "added_time": "2025-11-04T22:51:36.565755"
+      },
+      {
+        "medicine_name": "Clopidogrel 150Mg Tablets",
+        "brand_names": "Clopilet",
+        "price": 36.0,
+        "description": "Prevents blood clots after heart attack/stroke",
+        "prescription_id": "65aaf1b5-9988-4411-bcbc-8f68a59ca887",
+        "added_time": "2025-11-04T22:51:36.565758"
+      },
+      {
+        "medicine_name": "Clopidogrel 75Mg And Aspirin 150Mg Capsules",
+        "brand_names": "Clopilet",
+        "price": 62.0,
+        "description": "Prevents blood clots after heart attack/stroke",
+        "prescription_id": "65aaf1b5-9988-4411-bcbc-8f68a59ca887",
+        "added_time": "2025-11-04T22:51:36.565761"
+      },
+      {
+        "medicine_name": "Clopidogrel 75Mg And Aspirin 75Mg Tablets IP",
+        "brand_names": "Clopilet",
+        "price": 21.0,
+        "description": "Prevents blood clots after heart attack/stroke",
+        "prescription_id": "65aaf1b5-9988-4411-bcbc-8f68a59ca887",
+        "added_time": "2025-11-04T22:51:36.565765"
+      },
+      {
+        "medicine_name": "Clopidogrel Tablets IP 75Mg",
+        "brand_names": "Clopilet",
+        "price": 18.7,
+        "description": "Prevents blood clots after heart attack/stroke",
+        "prescription_id": "65aaf1b5-9988-4411-bcbc-8f68a59ca887",
+        "added_time": "2025-11-04T22:51:36.565768"
+      }
+    ],
+    "total_amount": 2845.7999999999997,
+    "created_time": "2025-11-04T17:01:44.607678",
+    "updated_time": "2025-11-04T22:51:36.565772"
+  }
+]

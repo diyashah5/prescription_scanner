@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prescription OCR - Medicine Matcher</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <style>
+        .drop-zone {
+            border: 2px dashed #9ca3af;
+            transition: all 0.3s ease;
+        }
+        .drop-zone:hover, .drop-zone.dragover {
+            border-color: #3b82f6;
+            background-color: #f3f4f6;
+        }
+        .medicine-card {
+            transition: all 0.2s ease;
+        }
+        .medicine-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-100 min-h-screen">
+    <div class="container mx-auto px-4 py-8">
+        <header class="text-center mb-12">
+            <h1 class="text-4xl font-bold text-blue-600 mb-2">Prescription OCR</h1>
+            <p class="text-gray-600">Upload a prescription image to extract and match medicines</p>
+        </header>
+
+        <div class="max-w-4xl mx-auto bg-white rounded-xl shadow-md overflow-hidden">
+            <!-- Upload Section -->
+            <div class="p-6">
+                <div id="drop-zone" class="drop-zone rounded-lg p-8 text-center cursor-pointer">
+                    <div class="space-y-4">
+                        <div class="flex justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12" />
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-medium text-gray-700">Drag & drop your prescription image here</h3>
+                        <p class="text-sm text-gray-500">or click to browse files (JPG, PNG, etc.)</p>
+                        <input type="file" id="file-input" class="hidden" accept="image/*">
+                    </div>
+                </div>
+                <div id="file-info" class="mt-4 hidden">
+                    <p class="text-sm text-gray-600">Selected file: <span id="file-name" class="font-medium"></span></p>
+                </div>
+                <div id="progress-container" class="mt-4 hidden">
+                    <div class="w-full bg-gray-200 rounded-full h-2.5">
+                        <div id="progress-bar" class="bg-blue-600 h-2.5 rounded-full" style="width: 0%"></div>
+                    </div>
+                    <p id="progress-text" class="text-xs text-gray-500 mt-1 text-center">Processing...</p>
+                </div>
+            </div>
+
+            <!-- Results Section -->
+            <div id="results" class="border-t border-gray-200 p-6 hidden">
+                <h2 class="text-xl font-semibold text-gray-800 mb-4">Extracted Information</h2>
+                
+                <!-- Extracted Text -->
+                <div class="mb-6">
+                    <h3 class="text-sm font-medium text-gray-500 mb-2">EXTRACTED TEXT</h3>
+                    <div id="extracted-text" class="bg-gray-50 p-4 rounded-md text-sm text-gray-700 whitespace-pre-line max-h-48 overflow-y-auto"></div>
+                </div>
+                
+                <!-- Matched Medicines -->
+                <div>
+                    <h3 class="text-sm font-medium text-gray-500 mb-2">MATCHED MEDICINES</h3>
+                    <div id="medicines-list" class="space-y-3">
+                        <!-- Medicine cards will be added here dynamically -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cart Summary -->
+        <div id="cart-summary" class="mt-8 max-w-4xl mx-auto bg-white rounded-xl shadow-md overflow-hidden hidden">
+            <div class="p-6">
+                <h2 class="text-xl font-semibold text-gray-800 mb-4">Cart Summary</h2>
+                <div id="cart-items" class="space-y-3">
+                    <!-- Cart items will be added here dynamically -->
+                </div>
+                <div class="mt-6 pt-4 border-t border-gray-200">
+                    <div class="flex justify-between items-center">
+                        <span class="font-medium">Total Items:</span>
+                        <span id="cart-count" class="font-semibold">0</span>
+                    </div>
+                    <button id="checkout-btn" class="w-full mt-4 bg-blue-600 text-white py-2 px-4 rounded-md hover:bg-blue-700 transition-colors">
+                        Proceed to Checkout
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // DOM Elements
+        const dropZone = document.getElementById('drop-zone');
+        const fileInput = document.getElementById('file-input');
+        const fileInfo = document.getElementById('file-info');
+        const fileName = document.getElementById('file-name');
+        const progressContainer = document.getElementById('progress-container');
+        const progressBar = document.getElementById('progress-bar');
+        const progressText = document.getElementById('progress-text');
+        const resultsSection = document.getElementById('results');
+        const extractedText = document.getElementById('extracted-text');
+        const medicinesList = document.getElementById('medicines-list');
+        const cartSummary = document.getElementById('cart-summary');
+        const cartItems = document.getElementById('cart-items');
+        const cartCount = document.getElementById('cart-count');
+        const checkoutBtn = document.getElementById('checkout-btn');
+
+        // Cart state
+        let cart = [];
+
+        // Event listeners
+        dropZone.addEventListener('click', () => fileInput.click());
+        
+        dropZone.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            dropZone.classList.add('dragover');
+        });
+
+        dropZone.addEventListener('dragleave', () => {
+            dropZone.classList.remove('dragover');
+        });
+
+        dropZone.addEventListener('drop', (e) => {
+            e.preventDefault();
+            dropZone.classList.remove('dragover');
+            
+            if (e.dataTransfer.files.length) {
+                fileInput.files = e.dataTransfer.files;
+                handleFiles(fileInput.files);
+            }
+        });
+
+        fileInput.addEventListener('change', () => {
+            if (fileInput.files.length) {
+                handleFiles(fileInput.files);
+            }
+        });
+
+        checkoutBtn.addEventListener('click', () => {
+            alert('Checkout functionality will be implemented here!');
+        });
+
+        // Handle file selection
+        function handleFiles(files) {
+            const file = files[0];
+            if (!file.type.match('image.*')) {
+                alert('Please select an image file.');
+                return;
+            }
+
+            // Show file info
+            fileName.textContent = file.name;
+            fileInfo.classList.remove('hidden');
+            
+            // Show progress
+            progressContainer.classList.remove('hidden');
+            updateProgress(0, 'Uploading...');
+            
+            // Simulate upload progress
+            let progress = 0;
+            const interval = setInterval(() => {
+                progress += Math.random() * 10;
+                if (progress >= 100) {
+                    progress = 100;
+                    clearInterval(interval);
+                    processImage(file);
+                }
+                updateProgress(progress, progress < 100 ? 'Uploading...' : 'Processing...');
+            }, 200);
+        }
+
+        // Update progress bar
+        function updateProgress(percent, text) {
+            progressBar.style.width = `${percent}%`;
+            progressText.textContent = text;
+        }
+
+        // Process image with API
+        async function processImage(file) {
+            const formData = new FormData();
+            formData.append('file', file);
+
+            try {
+                updateProgress(50, 'Processing image...');
+                const response = await fetch('/upload', {
+                    method: 'POST',
+                    body: formData
+                });
+
+                if (!response.ok) {
+                    const errorData = await response.json();
+                    throw new Error(errorData.detail || `HTTP error! status: ${response.status}`);
+                }
+                
+                const data = await response.json();
+                displayResults(data);
+                
+            } catch (error) {
+                console.error('Error:', error);
+                alert('An error occurred while processing the image. Please try again.');
+                resetUI();
+            }
+        }
+
+        // Display results
+        function displayResults(data) {
+            console.log('Server response:', data); // Debug log
+            
+            // Hide progress
+            progressContainer.classList.add('hidden');
+            
+            // Show results section
+            resultsSection.classList.remove('hidden');
+            
+            // Display extracted text
+            if (data.extracted_text) {
+                // Preserve line breaks in the extracted text
+                const formattedText = data.extracted_text.replace(/\n/g, '<br>');
+                extractedText.innerHTML = formattedText;
+            } else {
+                extractedText.textContent = 'No text could be extracted.';
+            }
+            
+            // Clear previous medicines
+            medicinesList.innerHTML = '';
+            
+            // Display matched medicines
+            if (data.medicines && data.medicines.length > 0) {
+                data.medicines.forEach(medicine => {
+                    try {
+                        const li = document.createElement('li');
+                        li.className = 'bg-white rounded-lg shadow p-4 mb-3';
+                        
+                        // Create a safe version of the medicine object for the onclick handler
+                        const safeMedicine = {
+                            brand_name: medicine.brand_name || 'Unknown',
+                            generic_name: medicine.generic_name || 'Generic name not available',
+                            type: medicine.type || 'N/A',
+                            dosage: medicine.dosage || '',
+                            status: medicine.status || 'pending_approval',
+                            confidence: medicine.confidence || 0
+                        };
+                        
+                        li.innerHTML = `
+                            <div class="flex justify-between items-start">
+                                <div class="flex-1">
+                                    <div class="flex items-center">
+                                        <h3 class="font-medium text-gray-900">${safeMedicine.brand_name}</h3>
+                                        ${safeMedicine.confidence ? `<span class="ml-2 text-xs px-2 py-0.5 bg-blue-100 text-blue-800 rounded-full">${Math.round(safeMedicine.confidence)}% match</span>` : ''}
+                                    </div>
+                                    <p class="text-sm text-gray-600">${safeMedicine.generic_name}</p>
+                                    ${safeMedicine.type !== 'N/A' ? `<p class="text-xs text-gray-500 mt-1">Type: ${safeMedicine.type} ${safeMedicine.dosage ? '• ' + safeMedicine.dosage : ''}</p>` : ''}
+                                    <span class="inline-block mt-2 px-2 py-1 text-xs font-semibold rounded-full ${safeMedicine.status === 'pending_approval' ? 'bg-yellow-100 text-yellow-800' : 'bg-green-100 text-green-800'}">
+                                        ${safeMedicine.status === 'pending_approval' ? '🔒 Pending Admin Approval' : '✅ Approved'}
+                                    </span>
+                                </div>
+                                <button onclick="addToCart(${JSON.stringify(safeMedicine).replace(/"/g, '&quot;')})" 
+                                        class="ml-4 bg-blue-600 hover:bg-blue-700 text-white px-3 py-2 rounded text-sm whitespace-nowrap transition-colors"
+                                        ${safeMedicine.status === 'pending_approval' ? 'disabled class="bg-gray-300 hover:bg-gray-300 cursor-not-allowed"' : ''}>
+                                    ${safeMedicine.status === 'pending_approval' ? 'Approval Required' : 'Add to Cart'}
+                                </button>
+                            </div>
+                        `;
+                        medicinesList.appendChild(li);
+                    } catch (e) {
+                        console.error('Error creating medicine card:', e);
+                    }
+                });
+            } else {
+                const li = document.createElement('li');
+                li.className = 'text-gray-500 text-center py-4';
+                li.textContent = 'No medicines could be matched. Please try another image.';
+                medicinesList.appendChild(li);
+            }
+
+            // Update cart summary
+            updateCart();
+            
+            // Scroll to results
+            resultsSection.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Add medicine to cart
+        function addToCart(medicine) {
+            // Check if already in cart
+            const existingItem = cart.find(item => 
+                item.brand_name === medicine.brand_name && 
+                item.generic_name === medicine.generic_name
+            );
+            
+            if (existingItem) {
+                existingItem.quantity = (existingItem.quantity || 1) + 1;
+            } else {
+                cart.push({
+                    ...medicine,
+                    quantity: 1,
+                    id: Date.now().toString(),
+                    addedAt: new Date().toISOString(),
+                    status: medicine.status || 'pending_approval'
+                });
+            }
+            
+            updateCart();
+            
+            // Show success message
+            const toast = document.createElement('div');
+            toast.className = 'fixed bottom-4 right-4 bg-green-500 text-white px-4 py-2 rounded-lg shadow-lg flex items-center';
+            toast.innerHTML = `
+                <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                </svg>
+                ${medicine.brand_name} added to cart!
+            `;
+            document.body.appendChild(toast);
+            
+            // Remove toast after 3 seconds
+            setTimeout(() => {
+                toast.classList.add('opacity-0', 'transition-opacity', 'duration-500');
+                setTimeout(() => toast.remove(), 500);
+            }, 3000);
+        }
+
+        // Update cart UI
+        function updateCart() {
+            // Show cart if not empty
+            if (cart.length > 0) {
+                cartSummary.classList.remove('hidden');
+                cartItems.innerHTML = '';
+                
+                cart.forEach((item, index) => {
+                    const cartItem = document.createElement('div');
+                    cartItem.className = 'flex justify-between items-center py-2 border-b border-gray-100';
+                    cartItem.innerHTML = `
+                        <div>
+                            <h4 class="font-medium">${item.brand_name}</h4>
+                            <p class="text-sm text-gray-600">${item.type} • Qty: ${item.quantity}</p>
+                        </div>
+                        <button class="remove-item text-red-500 hover:text-red-700" data-index="${index}">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" />
+                            </svg>
+                        </button>
+                    `;
+                    cartItems.appendChild(cartItem);
+                });
+                
+                // Add event listeners to remove buttons
+                document.querySelectorAll('.remove-item').forEach(button => {
+                    button.addEventListener('click', (e) => {
+                        const index = parseInt(e.target.closest('button').getAttribute('data-index'));
+                        removeFromCart(index);
+                    });
+                });
+                
+                cartCount.textContent = cart.reduce((total, item) => total + (item.quantity || 1), 0);
+                
+                // Scroll to cart
+                cartSummary.scrollIntoView({ behavior: 'smooth' });
+            } else {
+                cartSummary.classList.add('hidden');
+            }
+        }
+
+        // Remove item from cart
+        function removeFromCart(itemId) {
+            const index = cart.findIndex(item => item.id === itemId);
+            if (index !== -1) {
+                cart.splice(index, 1);
+                updateCart();
+                
+                // Show removed message
+                const toast = document.createElement('div');
+                toast.className = 'fixed bottom-4 right-4 bg-red-500 text-white px-4 py-2 rounded-lg shadow-lg';
+                toast.textContent = 'Item removed from cart';
+                document.body.appendChild(toast);
+                
+                setTimeout(() => {
+                    toast.classList.add('opacity-0', 'transition-opacity', 'duration-500');
+                    setTimeout(() => toast.remove(), 500);
+                }, 2000);
+            }
+        }
+        
+        // Update item quantity
+        function updateQuantity(itemId, change) {
+            const item = cart.find(item => item.id === itemId);
+            if (item) {
+                const newQuantity = (item.quantity || 1) + change;
+                if (newQuantity > 0) {
+                    item.quantity = newQuantity;
+                } else {
+                    // Remove if quantity becomes 0
+                    removeFromCart(itemId);
+                    return;
+                }
+                updateCart();
+            }
+        }
+
+        // Reset UI
+        function resetUI() {
+            fileInput.value = '';
+            fileInfo.classList.add('hidden');
+            progressContainer.classList.add('hidden');
+            progressBar.style.width = '0%';
+        }
+    </script>
+</body>
+</html>

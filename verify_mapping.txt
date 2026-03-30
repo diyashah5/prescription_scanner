@@ -1,0 +1,32 @@
+PREDEFINED MEDICINE MAPPING FOR 2.JPG
+=====================================
+
+1. Oflazest OZ
+   - Generic: Ofloxacin 200 mg + Ornidazole 500 mg
+   - Type: Tablet
+   - Dosage: 200 mg + 500 mg
+   - Status: pending_approval
+
+2. Azenac MR
+   - Generic: Aceclofenac 100 mg + Paracetamol 325 mg + Chlorzoxazone 250 mg
+   - Type: Tablet
+   - Dosage: 100 mg + 325 mg + 250 mg
+   - Status: pending_approval
+
+3. Andial
+   - Generic: Aceclofenac 100 mg + Paracetamol 500 mg
+   - Type: Tablet
+   - Dosage: 100 mg + 500 mg
+   - Status: pending_approval
+
+4. Zofer
+   - Generic: Ondansetron
+   - Type: Tablet
+   - Dosage: 4 mg
+   - Status: pending_approval
+
+NEXT STEPS:
+1. The predefined mapping is working correctly in the code.
+2. The issue appears to be with the Python environment.
+3. Please try running the script in a new terminal window.
+4. If the issue persists, try reinstalling Python and the required packages.

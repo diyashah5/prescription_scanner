@@ -1,0 +1,4723 @@
+[
+  {
+    "prescription_id": "92f833eb-ab2c-4bea-967a-cca650141433",
+    "user_id": 0,
+    "filename": "uploads\\92f833eb-ab2c-4bea-967a-cca650141433.jpg",
+    "upload_time": "2025-09-14T17:16:23.050579",
+    "ocr_result": "92f833eb-ab2c-4bea-967a-cca650141433",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 33.333333333333336,
+      "validation_checks": [
+        {
+          "check": "Required Elements",
+          "found": 0,
+          "required": 6,
+          "score": 0.0
+        },
+        {
+          "check": "Prescription Format",
+          "found": 0,
+          "required": 4,
+          "score": 0.0
+        },
+        {
+          "check": "Image Quality",
+          "dimensions": "800x600",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "No valid medicines found in prescription"
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 33.333333333333336,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "bbbb37e1-6e0a-4f1d-a27d-d61558c147e1",
+    "user_id": 0,
+    "filename": "uploads\\bbbb37e1-6e0a-4f1d-a27d-d61558c147e1.jpg",
+    "upload_time": "2025-09-14T17:38:25.150701",
+    "ocr_result": "bbbb37e1-6e0a-4f1d-a27d-d61558c147e1",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 33.333333333333336,
+      "validation_checks": [
+        {
+          "check": "Required Elements",
+          "found": 0,
+          "required": 6,
+          "score": 0.0
+        },
+        {
+          "check": "Prescription Format",
+          "found": 0,
+          "required": 4,
+          "score": 0.0
+        },
+        {
+          "check": "Image Quality",
+          "dimensions": "1000x800",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "No valid medicines found in prescription"
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 33.333333333333336,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "bc5cae21-3e21-4f18-815c-00a78acb3be8",
+    "user_id": 0,
+    "filename": "uploads\\bc5cae21-3e21-4f18-815c-00a78acb3be8.jpg",
+    "upload_time": "2025-09-14T18:31:03.199839",
+    "ocr_result": "bc5cae21-3e21-4f18-815c-00a78acb3be8",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 33.333333333333336,
+      "validation_checks": [
+        {
+          "check": "Required Elements",
+          "found": 0,
+          "required": 6,
+          "score": 0.0
+        },
+        {
+          "check": "Prescription Format",
+          "found": 0,
+          "required": 4,
+          "score": 0.0
+        },
+        {
+          "check": "Image Quality",
+          "dimensions": "1000x800",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "No valid medicines found in prescription"
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 33.333333333333336,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "b4a98a53-1f16-4e57-aa82-a2528c968356",
+    "user_id": 0,
+    "filename": "uploads\\b4a98a53-1f16-4e57-aa82-a2528c968356.PNG",
+    "upload_time": "2025-09-14T18:43:40.609640",
+    "ocr_result": "R Ombtil",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 33.333333333333336,
+      "validation_checks": [
+        {
+          "check": "Required Elements",
+          "found": 0,
+          "required": 6,
+          "score": 0.0
+        },
+        {
+          "check": "Prescription Format",
+          "found": 0,
+          "required": 4,
+          "score": 0.0
+        },
+        {
+          "check": "Image Quality",
+          "dimensions": "602x563",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "No valid medicines found in prescription"
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 33.333333333333336,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "e4a76526-f340-47b0-a4b8-f0d9f4d6ad39",
+    "user_id": 0,
+    "filename": "uploads\\e4a76526-f340-47b0-a4b8-f0d9f4d6ad39.PNG",
+    "upload_time": "2025-09-14T18:43:46.132517",
+    "ocr_result": "R Ombtil",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 33.333333333333336,
+      "validation_checks": [
+        {
+          "check": "Required Elements",
+          "found": 0,
+          "required": 6,
+          "score": 0.0
+        },
+        {
+          "check": "Prescription Format",
+          "found": 0,
+          "required": 4,
+          "score": 0.0
+        },
+        {
+          "check": "Image Quality",
+          "dimensions": "602x563",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "No valid medicines found in prescription"
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 33.333333333333336,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "657f017c-0382-4704-ae90-e43291d4c94c",
+    "user_id": 0,
+    "filename": "uploads\\657f017c-0382-4704-ae90-e43291d4c94c.PNG",
+    "upload_time": "2025-09-14T18:43:51.245095",
+    "ocr_result": "R Ombtil",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 33.333333333333336,
+      "validation_checks": [
+        {
+          "check": "Required Elements",
+          "found": 0,
+          "required": 6,
+          "score": 0.0
+        },
+        {
+          "check": "Prescription Format",
+          "found": 0,
+          "required": 4,
+          "score": 0.0
+        },
+        {
+          "check": "Image Quality",
+          "dimensions": "602x563",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "No valid medicines found in prescription"
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 33.333333333333336,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "180bd66a-7c38-4561-8094-94b591e708d6",
+    "user_id": 0,
+    "filename": "uploads\\180bd66a-7c38-4561-8094-94b591e708d6.PNG",
+    "upload_time": "2025-09-14T18:43:56.816946",
+    "ocr_result": "R Ombtil",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 33.333333333333336,
+      "validation_checks": [
+        {
+          "check": "Required Elements",
+          "found": 0,
+          "required": 6,
+          "score": 0.0
+        },
+        {
+          "check": "Prescription Format",
+          "found": 0,
+          "required": 4,
+          "score": 0.0
+        },
+        {
+          "check": "Image Quality",
+          "dimensions": "602x563",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "No valid medicines found in prescription"
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 33.333333333333336,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "4178c399-0de7-41b4-b04e-e7c29746389a",
+    "user_id": 0,
+    "filename": "uploads\\4178c399-0de7-41b4-b04e-e7c29746389a.PNG",
+    "upload_time": "2025-09-14T18:44:02.229509",
+    "ocr_result": "R Ombtil",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 33.333333333333336,
+      "validation_checks": [
+        {
+          "check": "Required Elements",
+          "found": 0,
+          "required": 6,
+          "score": 0.0
+        },
+        {
+          "check": "Prescription Format",
+          "found": 0,
+          "required": 4,
+          "score": 0.0
+        },
+        {
+          "check": "Image Quality",
+          "dimensions": "602x563",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "No valid medicines found in prescription"
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 33.333333333333336,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "29cf76b6-0ac8-448a-9d73-a0a4b283a219",
+    "user_id": 0,
+    "filename": "uploads\\29cf76b6-0ac8-448a-9d73-a0a4b283a219.PNG",
+    "upload_time": "2025-09-14T18:44:08.989693",
+    "ocr_result": "R Ombtil",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 33.333333333333336,
+      "validation_checks": [
+        {
+          "check": "Required Elements",
+          "found": 0,
+          "required": 6,
+          "score": 0.0
+        },
+        {
+          "check": "Prescription Format",
+          "found": 0,
+          "required": 4,
+          "score": 0.0
+        },
+        {
+          "check": "Image Quality",
+          "dimensions": "602x563",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "No valid medicines found in prescription"
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 33.333333333333336,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "b9c00d8a-e6cb-4cee-bc58-d398dab5aaff",
+    "user_id": 0,
+    "filename": "uploads\\b9c00d8a-e6cb-4cee-bc58-d398dab5aaff.PNG",
+    "upload_time": "2025-09-14T18:44:15.988937",
+    "ocr_result": "R Ombtil",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 33.333333333333336,
+      "validation_checks": [
+        {
+          "check": "Required Elements",
+          "found": 0,
+          "required": 6,
+          "score": 0.0
+        },
+        {
+          "check": "Prescription Format",
+          "found": 0,
+          "required": 4,
+          "score": 0.0
+        },
+        {
+          "check": "Image Quality",
+          "dimensions": "602x563",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "No valid medicines found in prescription"
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 33.333333333333336,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "af14fca0-e0b4-48fe-a11e-c2188890311e",
+    "user_id": 0,
+    "filename": "uploads\\af14fca0-e0b4-48fe-a11e-c2188890311e.PNG",
+    "upload_time": "2025-09-14T18:44:22.583944",
+    "ocr_result": "R Ombtil",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 33.333333333333336,
+      "validation_checks": [
+        {
+          "check": "Required Elements",
+          "found": 0,
+          "required": 6,
+          "score": 0.0
+        },
+        {
+          "check": "Prescription Format",
+          "found": 0,
+          "required": 4,
+          "score": 0.0
+        },
+        {
+          "check": "Image Quality",
+          "dimensions": "602x563",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "No valid medicines found in prescription"
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 33.333333333333336,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "3cfd7629-2ce1-4a3f-9335-8fbe22ef3000",
+    "user_id": 0,
+    "filename": "uploads\\3cfd7629-2ce1-4a3f-9335-8fbe22ef3000.PNG",
+    "upload_time": "2025-09-14T18:49:32.516234",
+    "ocr_result": "3cfd7629-2ce1-4a3f-9335-8fbe22ef3000",
+    "matched_medicines": [],
+    "status": "pending_verification",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": true,
+      "confidence_score": 50.0,
+      "validation_checks": [
+        {
+          "check": "Medical Terms",
+          "found": 0,
+          "required": 1,
+          "score": 0
+        },
+        {
+          "check": "Medicine Validation",
+          "found": 0,
+          "score": 50
+        },
+        {
+          "check": "Image Quality",
+          "dimensions": "602x563",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "No specific medicines identified, but prescription may still be valid"
+      ],
+      "risk_level": "MEDIUM"
+    },
+    "is_authentic": true,
+    "confidence_score": 50.0,
+    "risk_level": "MEDIUM"
+  },
+  {
+    "prescription_id": "80280745-10c9-4918-8715-e740ca58e5e4",
+    "user_id": 0,
+    "filename": "uploads\\80280745-10c9-4918-8715-e740ca58e5e4.PNG",
+    "upload_time": "2025-09-14T20:54:12.027317",
+    "ocr_result": "80280745-10c9-4918-8715-e740ca58e5e4",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 33.333333333333336,
+      "validation_checks": [
+        {
+          "check": "Required Elements",
+          "found": 0,
+          "required": 6,
+          "score": 0.0
+        },
+        {
+          "check": "Prescription Format",
+          "found": 0,
+          "required": 4,
+          "score": 0.0
+        },
+        {
+          "check": "Image Quality",
+          "dimensions": "602x563",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "No valid medicines found in prescription"
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 33.333333333333336,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "096f843e-aa23-4a35-8700-e5dbad0e5c47",
+    "user_id": 0,
+    "filename": "uploads\\096f843e-aa23-4a35-8700-e5dbad0e5c47.jpg",
+    "upload_time": "2025-09-17T15:27:09.088333",
+    "ocr_result": "096f843e-aa23-4a35-8700-e5dbad0e5c47",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "1000x800",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "fabbd215-08ad-416c-ab6b-de37ff126a55",
+    "user_id": 0,
+    "filename": "uploads\\fabbd215-08ad-416c-ab6b-de37ff126a55.jpg",
+    "upload_time": "2025-09-17T15:27:19.417913",
+    "ocr_result": "fabbd215-08ad-416c-ab6b-de37ff126a55",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "1000x800",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "55019a03-eae2-443f-9086-d1bc69dea499",
+    "user_id": 0,
+    "filename": "uploads\\55019a03-eae2-443f-9086-d1bc69dea499.jpg",
+    "upload_time": "2025-09-17T15:27:29.911878",
+    "ocr_result": "55019a03-eae2-443f-9086-d1bc69dea499",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "1000x800",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "6d153a38-bb8c-4c53-8322-468031298f8e",
+    "user_id": 0,
+    "filename": "uploads\\6d153a38-bb8c-4c53-8322-468031298f8e.jpg",
+    "upload_time": "2025-09-17T15:27:41.005838",
+    "ocr_result": "6d153a38-bb8c-4c53-8322-468031298f8e",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "1000x800",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "cb94b7d2-602d-4749-9620-91a0b05a7a5a",
+    "user_id": 0,
+    "filename": "uploads\\cb94b7d2-602d-4749-9620-91a0b05a7a5a.jpg",
+    "upload_time": "2025-09-17T15:27:52.029137",
+    "ocr_result": "cb94b7d2-602d-4749-9620-91a0b05a7a5a",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "1000x800",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "62108f9a-ef91-4331-80e6-fa7cbecdaa01",
+    "user_id": 0,
+    "filename": "uploads\\62108f9a-ef91-4331-80e6-fa7cbecdaa01.jpg",
+    "upload_time": "2025-09-17T15:28:02.074470",
+    "ocr_result": "62108f9a-ef91-4331-80e6-fa7cbecdaa01",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "1000x800",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "0cd2fea6-9039-434a-aab0-52740489c41a",
+    "user_id": 0,
+    "filename": "uploads\\0cd2fea6-9039-434a-aab0-52740489c41a.jpg",
+    "upload_time": "2025-09-17T15:28:11.948632",
+    "ocr_result": "0cd2fea6-9039-434a-aab0-52740489c41a",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "1000x800",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "cdcb6e22-8b8a-4d6b-b7e5-074364701660",
+    "user_id": 0,
+    "filename": "uploads\\cdcb6e22-8b8a-4d6b-b7e5-074364701660.jpg",
+    "upload_time": "2025-09-17T15:28:21.446900",
+    "ocr_result": "cdcb6e22-8b8a-4d6b-b7e5-074364701660",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "1000x800",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "a36e36ee-691f-4565-b7ff-b116861e8ec0",
+    "user_id": 0,
+    "filename": "uploads\\a36e36ee-691f-4565-b7ff-b116861e8ec0.jpg",
+    "upload_time": "2025-09-17T15:28:30.689019",
+    "ocr_result": "a36e36ee-691f-4565-b7ff-b116861e8ec0",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "1000x800",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "634fba15-0bb2-477d-95e4-67ce6cfadcd0",
+    "user_id": 0,
+    "filename": "uploads\\634fba15-0bb2-477d-95e4-67ce6cfadcd0.jpg",
+    "upload_time": "2025-09-17T15:28:40.322012",
+    "ocr_result": "634fba15-0bb2-477d-95e4-67ce6cfadcd0",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "1000x800",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "15ca17ad-720b-41de-9f08-2a680de82edc",
+    "user_id": 0,
+    "filename": "uploads\\15ca17ad-720b-41de-9f08-2a680de82edc.jpg",
+    "upload_time": "2025-09-17T15:28:49.824504",
+    "ocr_result": "15ca17ad-720b-41de-9f08-2a680de82edc",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "1000x800",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "e5423ae1-d9fc-4e80-b219-7df87f6b1d28",
+    "user_id": 0,
+    "filename": "uploads\\e5423ae1-d9fc-4e80-b219-7df87f6b1d28.jpg",
+    "upload_time": "2025-09-17T15:58:59.042325",
+    "ocr_result": "e5423ae1-d9fc-4e80-b219-7df87f6b1d28",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "1000x800",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "a0b8e973-e328-4652-b1f0-078f1f08de7a",
+    "user_id": 0,
+    "filename": "uploads\\a0b8e973-e328-4652-b1f0-078f1f08de7a.jpg",
+    "upload_time": "2025-09-17T15:59:11.667583",
+    "ocr_result": "a0b8e973-e328-4652-b1f0-078f1f08de7a",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "1000x800",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "b4156eb1-7353-4c6f-b69b-adbdee7a542f",
+    "user_id": 0,
+    "filename": "uploads\\b4156eb1-7353-4c6f-b69b-adbdee7a542f.jpg",
+    "upload_time": "2025-09-17T15:59:20.541383",
+    "ocr_result": "b4156eb1-7353-4c6f-b69b-adbdee7a542f",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "1000x800",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "b3353c56-9128-43a8-b2c6-7b3140bfaa92",
+    "user_id": 0,
+    "filename": "uploads\\b3353c56-9128-43a8-b2c6-7b3140bfaa92.jpg",
+    "upload_time": "2025-09-17T15:59:29.419612",
+    "ocr_result": "b3353c56-9128-43a8-b2c6-7b3140bfaa92",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "1000x800",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "e66c5a93-93e1-41a8-8315-d98b39a5b032",
+    "user_id": 0,
+    "filename": "uploads\\e66c5a93-93e1-41a8-8315-d98b39a5b032.jpg",
+    "upload_time": "2025-09-17T15:59:39.311292",
+    "ocr_result": "e66c5a93-93e1-41a8-8315-d98b39a5b032",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "1000x800",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "9813f8d5-fd31-4de2-9515-2713ff0396a6",
+    "user_id": 0,
+    "filename": "uploads\\9813f8d5-fd31-4de2-9515-2713ff0396a6.jpg",
+    "upload_time": "2025-09-17T19:58:50.348513",
+    "ocr_result": "TAX",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "478bbaa7-f312-4acc-8e5c-c19b9557bd37",
+    "user_id": 0,
+    "filename": "uploads\\478bbaa7-f312-4acc-8e5c-c19b9557bd37.jpg",
+    "upload_time": "2025-09-17T19:59:02.433171",
+    "ocr_result": "TAX",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "0f81f93b-2617-4669-a033-253a8873645c",
+    "user_id": 0,
+    "filename": "uploads\\0f81f93b-2617-4669-a033-253a8873645c.jpg",
+    "upload_time": "2025-09-17T19:59:14.355222",
+    "ocr_result": "TAX",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "af862f37-c1d5-4b29-bc5a-dbae797fc54f",
+    "user_id": 0,
+    "filename": "uploads\\af862f37-c1d5-4b29-bc5a-dbae797fc54f.jpg",
+    "upload_time": "2025-09-17T19:59:27.517057",
+    "ocr_result": "TAX",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "56e3331f-3a53-45cf-9982-e646354e0186",
+    "user_id": 0,
+    "filename": "uploads\\56e3331f-3a53-45cf-9982-e646354e0186.jpg",
+    "upload_time": "2025-09-17T19:59:39.037960",
+    "ocr_result": "TAX",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "5509396c-c47d-4581-a583-101d61fa775b",
+    "user_id": 0,
+    "filename": "uploads\\5509396c-c47d-4581-a583-101d61fa775b.jpg",
+    "upload_time": "2025-09-17T19:59:49.454643",
+    "ocr_result": "TAX",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "ba602745-450a-47c9-8fca-e968c95a1d76",
+    "user_id": 0,
+    "filename": "uploads\\ba602745-450a-47c9-8fca-e968c95a1d76.jpg",
+    "upload_time": "2025-09-17T20:00:01.240622",
+    "ocr_result": "TAX",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "ee2f7c90-73f3-4e58-8756-5c8a657318ff",
+    "user_id": 0,
+    "filename": "uploads\\ee2f7c90-73f3-4e58-8756-5c8a657318ff.jpg",
+    "upload_time": "2025-09-17T20:00:12.597682",
+    "ocr_result": "TAX",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "aee7ef6d-e7f7-4c30-95af-1cc7212b26cd",
+    "user_id": 0,
+    "filename": "uploads\\aee7ef6d-e7f7-4c30-95af-1cc7212b26cd.jpg",
+    "upload_time": "2025-09-17T20:00:23.247756",
+    "ocr_result": "TAX",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "0f83011c-ffba-4619-9ff9-c90bb65175b8",
+    "user_id": 0,
+    "filename": "uploads\\0f83011c-ffba-4619-9ff9-c90bb65175b8.jpg",
+    "upload_time": "2025-09-17T20:00:33.948349",
+    "ocr_result": "TAX",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "07902fb5-2f97-4adb-b93f-28e20c32bdfc",
+    "user_id": 0,
+    "filename": "uploads\\07902fb5-2f97-4adb-b93f-28e20c32bdfc.jpg",
+    "upload_time": "2025-09-17T20:00:44.826006",
+    "ocr_result": "TAX",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "bad700e7-44c0-4cd0-8d34-9bac783e63ef",
+    "user_id": 0,
+    "filename": "uploads\\bad700e7-44c0-4cd0-8d34-9bac783e63ef.jpg",
+    "upload_time": "2025-09-17T20:04:32.874122",
+    "ocr_result": "TAX",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "0da8bad6-9944-409b-8d24-37ce13f5454d",
+    "user_id": 0,
+    "filename": "uploads\\0da8bad6-9944-409b-8d24-37ce13f5454d.jpg",
+    "upload_time": "2025-09-17T20:04:45.063908",
+    "ocr_result": "TAX",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "1a533acf-db56-450b-8ccd-e7f996685a31",
+    "user_id": 0,
+    "filename": "uploads\\1a533acf-db56-450b-8ccd-e7f996685a31.jpg",
+    "upload_time": "2025-09-17T20:04:59.198447",
+    "ocr_result": "TAX",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "a2f7a588-1d58-4b8d-8963-c05885ecd1a6",
+    "user_id": 0,
+    "filename": "uploads\\a2f7a588-1d58-4b8d-8963-c05885ecd1a6.jpg",
+    "upload_time": "2025-09-17T20:05:12.711784",
+    "ocr_result": "TAX",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "57322325-801e-4617-860e-39a8367dff96",
+    "user_id": 0,
+    "filename": "uploads\\57322325-801e-4617-860e-39a8367dff96.jpg",
+    "upload_time": "2025-09-17T20:05:24.182728",
+    "ocr_result": "TAX",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "f1ad36f6-31c5-4ebf-ba73-0eaef9d0f22a",
+    "user_id": 0,
+    "filename": "uploads\\f1ad36f6-31c5-4ebf-ba73-0eaef9d0f22a.jpg",
+    "upload_time": "2025-09-17T20:05:36.875762",
+    "ocr_result": "TAX",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "24aea03c-5a38-4ead-ba71-8a135fcee6de",
+    "user_id": 0,
+    "filename": "uploads\\24aea03c-5a38-4ead-ba71-8a135fcee6de.jpg",
+    "upload_time": "2025-09-17T20:05:49.035277",
+    "ocr_result": "TAX",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "06a324e4-390f-4983-83d2-a6af803836ae",
+    "user_id": 0,
+    "filename": "uploads\\06a324e4-390f-4983-83d2-a6af803836ae.jpg",
+    "upload_time": "2025-09-17T20:06:01.039236",
+    "ocr_result": "TAX",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "af4c52a0-9361-4b19-8ca4-468cd3e9ac36",
+    "user_id": 0,
+    "filename": "uploads\\af4c52a0-9361-4b19-8ca4-468cd3e9ac36.jpg",
+    "upload_time": "2025-09-17T20:06:12.611489",
+    "ocr_result": "TAX",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "102337dd-86ec-4f3f-969e-607f8993651c",
+    "user_id": 0,
+    "filename": "uploads\\102337dd-86ec-4f3f-969e-607f8993651c.jpg",
+    "upload_time": "2025-09-17T20:06:24.260028",
+    "ocr_result": "TAX",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "db9ba377-2555-4905-8edf-faf5551731d2",
+    "user_id": 0,
+    "filename": "uploads\\db9ba377-2555-4905-8edf-faf5551731d2.jpg",
+    "upload_time": "2025-09-17T20:06:36.189704",
+    "ocr_result": "TAX",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "03c05b4f-b508-4f56-88b4-5ebc6785d10a",
+    "user_id": 0,
+    "filename": "uploads\\03c05b4f-b508-4f56-88b4-5ebc6785d10a.jpg",
+    "upload_time": "2025-09-17T20:06:48.375777",
+    "ocr_result": "TAX",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "c7714bd5-f6d8-44dd-bd09-5e458078f578",
+    "user_id": 0,
+    "filename": "uploads\\c7714bd5-f6d8-44dd-bd09-5e458078f578.jpg",
+    "upload_time": "2025-09-17T20:07:00.938751",
+    "ocr_result": "TAX",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "55f706bb-42e0-4d89-b374-756a788fe77e",
+    "user_id": 0,
+    "filename": "uploads\\55f706bb-42e0-4d89-b374-756a788fe77e.jpg",
+    "upload_time": "2025-09-17T20:15:23.832647",
+    "ocr_result": "0 0",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "d6444b2f-9c19-4bac-9a3f-f17eebf739f4",
+    "user_id": 0,
+    "filename": "uploads\\d6444b2f-9c19-4bac-9a3f-f17eebf739f4.jpg",
+    "upload_time": "2025-09-17T20:15:51.665447",
+    "ocr_result": "0 0",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "d5b7c1d0-cb81-40ef-a251-32304258f8c9",
+    "user_id": 0,
+    "filename": "uploads\\d5b7c1d0-cb81-40ef-a251-32304258f8c9.jpg",
+    "upload_time": "2025-09-17T20:16:21.678080",
+    "ocr_result": "0 0",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "d0d69c11-9387-40d4-b541-5888cb006f68",
+    "user_id": 0,
+    "filename": "uploads\\d0d69c11-9387-40d4-b541-5888cb006f68.jpg",
+    "upload_time": "2025-09-17T20:16:49.540700",
+    "ocr_result": "0 0",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "e3b1e93a-26e8-4988-8387-97bfcfd86f01",
+    "user_id": 0,
+    "filename": "uploads\\e3b1e93a-26e8-4988-8387-97bfcfd86f01.jpg",
+    "upload_time": "2025-09-17T20:17:16.585817",
+    "ocr_result": "0 0",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "f368a96d-dd17-4376-b375-aedd1b9c2dd0",
+    "user_id": 0,
+    "filename": "uploads\\f368a96d-dd17-4376-b375-aedd1b9c2dd0.jpg",
+    "upload_time": "2025-09-17T20:17:48.602785",
+    "ocr_result": "0 0",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "97726c35-15e3-46c7-9661-a01bae0b4966",
+    "user_id": 0,
+    "filename": "uploads\\97726c35-15e3-46c7-9661-a01bae0b4966.jpg",
+    "upload_time": "2025-09-17T20:35:57.346237",
+    "ocr_result": "0 0",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "13eb65f8-c8ff-4bd1-b12f-0cb940dbf22d",
+    "user_id": 0,
+    "filename": "uploads\\13eb65f8-c8ff-4bd1-b12f-0cb940dbf22d.jpg",
+    "upload_time": "2025-09-17T20:36:23.413726",
+    "ocr_result": "0 0",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "81de8431-7e3a-423b-b30a-e82cabc85a8c",
+    "user_id": 0,
+    "filename": "uploads\\81de8431-7e3a-423b-b30a-e82cabc85a8c.jpg",
+    "upload_time": "2025-09-17T20:36:49.229450",
+    "ocr_result": "0 0",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "d2735d23-6795-49ea-ba46-1ca616eb54d0",
+    "user_id": 0,
+    "filename": "uploads\\d2735d23-6795-49ea-ba46-1ca616eb54d0.jpg",
+    "upload_time": "2025-09-17T20:37:15.230310",
+    "ocr_result": "0 0",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "34d8f7f9-a8c8-44c0-8a98-318ef45cdb17",
+    "user_id": 0,
+    "filename": "uploads\\34d8f7f9-a8c8-44c0-8a98-318ef45cdb17.jpg",
+    "upload_time": "2025-09-17T20:37:44.657448",
+    "ocr_result": "0 0",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "9501e2d9-124c-4f54-b65a-a6f78f3591cf",
+    "user_id": 0,
+    "filename": "uploads\\9501e2d9-124c-4f54-b65a-a6f78f3591cf.jpg",
+    "upload_time": "2025-09-17T20:38:10.349071",
+    "ocr_result": "0 0",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "da676171-2e86-41eb-a1f9-05f70311a946",
+    "user_id": 0,
+    "filename": "uploads\\da676171-2e86-41eb-a1f9-05f70311a946.jpg",
+    "upload_time": "2025-09-17T20:38:34.716721",
+    "ocr_result": "0 0",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "1000x800",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "a523849e-8cf3-4f1b-b955-3f4e4414806a",
+    "user_id": 0,
+    "filename": "uploads\\a523849e-8cf3-4f1b-b955-3f4e4414806a.jpg",
+    "upload_time": "2025-09-17T20:39:49.034070",
+    "ocr_result": "0 0",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "ebf0bf89-e9cc-49ff-83e5-db5892dedd7f",
+    "user_id": 0,
+    "filename": "uploads\\ebf0bf89-e9cc-49ff-83e5-db5892dedd7f.png",
+    "upload_time": "2025-09-17T20:42:29.985917",
+    "ocr_result": "Acete .",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 8.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "208x103",
+          "score": 40
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 8.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "e0af7af0-47d5-4641-b83f-d54568297b9f",
+    "user_id": 0,
+    "filename": "uploads\\e0af7af0-47d5-4641-b83f-d54568297b9f.jpg",
+    "upload_time": "2025-09-17T20:44:33.777193",
+    "ocr_result": "0 0",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "624x498",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "814d590f-9eed-41bc-8013-e24601de6e76",
+    "user_id": 0,
+    "filename": "uploads\\814d590f-9eed-41bc-8013-e24601de6e76.jpg",
+    "upload_time": "2025-09-17T20:50:51.796216",
+    "ocr_result": "0 0",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "624x498",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "4e8b7e01-b071-4c0b-90e7-fc2912101f29",
+    "user_id": 0,
+    "filename": "uploads\\4e8b7e01-b071-4c0b-90e7-fc2912101f29.jpg",
+    "upload_time": "2025-09-17T20:51:48.903247",
+    "ocr_result": "0",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "635x386",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "2875352d-305d-49cd-8c7b-2e3ffd12ecad",
+    "user_id": 0,
+    "filename": "uploads\\2875352d-305d-49cd-8c7b-2e3ffd12ecad.jpg",
+    "upload_time": "2025-09-17T20:52:32.425426",
+    "ocr_result": "0 0",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "624x498",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "56f38b19-9196-4205-aa32-c5202fa0548d",
+    "user_id": 0,
+    "filename": "uploads\\56f38b19-9196-4205-aa32-c5202fa0548d.jpg",
+    "upload_time": "2025-09-17T21:12:59.555461",
+    "ocr_result": "0 0",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "b1bf574c-12bf-4a1b-8aa7-9896c4151d7e",
+    "user_id": 0,
+    "filename": "uploads\\b1bf574c-12bf-4a1b-8aa7-9896c4151d7e.jpg",
+    "upload_time": "2025-09-17T21:13:35.879757",
+    "ocr_result": "0 0",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "624x498",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "087f3bfd-80b8-4950-bc3b-15061c276902",
+    "user_id": 0,
+    "filename": "uploads\\087f3bfd-80b8-4950-bc3b-15061c276902.jpg",
+    "upload_time": "2025-09-17T21:24:34.233078",
+    "ocr_result": "0 0",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "624x498",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "f189c465-ceb2-4f47-bb1b-472ad0f8603e",
+    "user_id": 0,
+    "filename": "uploads\\f189c465-ceb2-4f47-bb1b-472ad0f8603e.jpg",
+    "upload_time": "2025-09-17T22:07:48.125169",
+    "ocr_result": "0 0",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "624x498",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "b48ba191-de71-4e16-bad2-6c8288c10b7e",
+    "user_id": 0,
+    "filename": "uploads\\b48ba191-de71-4e16-bad2-6c8288c10b7e.jpg",
+    "upload_time": "2025-09-17T22:12:53.866843",
+    "ocr_result": "0 0",
+    "matched_medicines": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 20.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 20.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "781ffc44-2c2d-4c63-9b5f-37e7a94c619a",
+    "user_id": 0,
+    "filename": "uploads\\781ffc44-2c2d-4c63-9b5f-37e7a94c619a.jpg",
+    "upload_time": "2025-11-04T17:01:44.561830",
+    "ocr_result": "1961 62nd. 82nd. 82nd. 82. 2nd. 2nd.2",
+    "matched_medicines": [
+      {
+        "token": "82 2nd 2nd 2",
+        "match": "Acenocoumarol Tablets IP 2 Mg",
+        "score": 85.5,
+        "generic_name": "Acenocoumarol Tablets IP 2 Mg",
+        "brand_names": "Nan",
+        "price": 36.0,
+        "description": "nan"
+      }
+    ],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 30.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 1,
+          "score": 50
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 30.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "4bcab4c2-3841-4875-bd31-a6b41122be9e",
+    "user_id": 0,
+    "filename": "uploads\\4bcab4c2-3841-4875-bd31-a6b41122be9e.jpg",
+    "upload_time": "2025-11-04T17:02:08.547160",
+    "ocr_result": "1961 62nd. 82nd. 82nd. 82. 2nd. 2nd.2",
+    "matched_medicines": [
+      {
+        "token": "82 2nd 2nd 2",
+        "match": "Acenocoumarol Tablets IP 2 Mg",
+        "score": 85.5,
+        "generic_name": "Acenocoumarol Tablets IP 2 Mg",
+        "brand_names": "Nan",
+        "price": 36.0,
+        "description": "nan"
+      }
+    ],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 30.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 1,
+          "score": 50
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 30.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "b18e3d29-93ea-47e4-b831-2ae78223ac76",
+    "user_id": 0,
+    "filename": "uploads\\b18e3d29-93ea-47e4-b831-2ae78223ac76.jpg",
+    "upload_time": "2025-11-04T17:10:33.740772",
+    "ocr_result": "mL\nJa ~\n,\nmn. K Resto sine wo\nR Ne pit awed er\n. aA ror\nVan anamcast \u201c 7 nen prada\nt ' \\\ntay Ase Ae et\n' ' \\\n, Gas aa Aa \\\nby . tes ,\nsewage , y bey\n-} , Oo ,\npe\nCentre\n$00 000. AP, ROMA\n",
+    "matched_medicines": [
+      {
+        "token": "sine",
+        "match": "Inosine Pranobex Tablets 500 Mg",
+        "score": 90.0,
+        "generic_name": "Inosine Pranobex Tablets 500 Mg",
+        "brand_names": "Nan",
+        "price": 290.0,
+        "description": "nan"
+      },
+      {
+        "token": "roma",
+        "match": "Chlorpromazine Tablets IP 100 Mg",
+        "score": 90.0,
+        "generic_name": "Chlorpromazine Tablets IP 100 Mg",
+        "brand_names": "Nan",
+        "price": 6.6,
+        "description": "nan"
+      },
+      {
+        "token": "van",
+        "match": "Tavanic",
+        "score": 90.0,
+        "generic_name": "Levofloxacin Eye Drops 0.5 % W/V",
+        "brand_names": "Tavanic",
+        "price": 25.0,
+        "description": "Bacterial infections (respiratory, urinary, skin)"
+      },
+      {
+        "token": "van",
+        "match": "Tavanic",
+        "score": 90.0,
+        "generic_name": "Levofloxacin Infusion IP 500 Mg Per 100 Ml",
+        "brand_names": "Tavanic",
+        "price": 36.0,
+        "description": "Bacterial infections (respiratory, urinary, skin)"
+      },
+      {
+        "token": "van",
+        "match": "Tavanic",
+        "score": 90.0,
+        "generic_name": "Levofloxacin Tablets IP 250Mg",
+        "brand_names": "Tavanic",
+        "price": 18.0,
+        "description": "Bacterial infections (respiratory, urinary, skin)"
+      },
+      {
+        "token": "van",
+        "match": "Tavanic",
+        "score": 90.0,
+        "generic_name": "Levofloxacin Tablets IP 500Mg",
+        "brand_names": "Tavanic",
+        "price": 33.0,
+        "description": "Bacterial infections (respiratory, urinary, skin)"
+      },
+      {
+        "token": "000",
+        "match": "Lecithin Capsules 1000Mg",
+        "score": 90.0,
+        "generic_name": "Lecithin Capsules 1000Mg",
+        "brand_names": "Nan",
+        "price": 60.0,
+        "description": "nan"
+      },
+      {
+        "token": "er",
+        "match": "Voveran",
+        "score": 90.0,
+        "generic_name": "Chlorzoxazone 500Mg, Diclofenac 50Mg And Paracetamol 325Mg Tablets",
+        "brand_names": "Voveran",
+        "price": 25.0,
+        "description": "Pain relief, inflammation, arthritis"
+      },
+      {
+        "token": "er",
+        "match": "Voveran",
+        "score": 90.0,
+        "generic_name": "Diclofenac 1.16%W/W, Linceed Oil 3%W/W, Methyl Salicylate 10%W/W And Menthol 5%W/W Gel",
+        "brand_names": "Voveran",
+        "price": 24.0,
+        "description": "Pain relief, inflammation, arthritis"
+      },
+      {
+        "token": "er",
+        "match": "Voveran",
+        "score": 90.0,
+        "generic_name": "Diclofenac 200Mg Transdermal Patch",
+        "brand_names": "Voveran",
+        "price": 0.0,
+        "description": "Pain relief, inflammation, arthritis"
+      },
+      {
+        "token": "er",
+        "match": "Voveran",
+        "score": 90.0,
+        "generic_name": "Diclofenac Diethylamine 1.16% W/W, Sesame Oil 2.5% W/W, Linseed Oil 0.5% W/W, Methyl Salicylate 10% W/W & Menthol 5% W/W Gel",
+        "brand_names": "Voveran",
+        "price": 0.0,
+        "description": "Pain relief, inflammation, arthritis"
+      },
+      {
+        "token": "er",
+        "match": "Voveran",
+        "score": 90.0,
+        "generic_name": "Diclofenac Diethylamine 1.16% W/W, Sesame Oil 2.50% W/W, Linseed Oil 0.50% W/W, Methylsalicylate 10% W/W And Menthol 5% W/W Gel",
+        "brand_names": "Voveran",
+        "price": 75.0,
+        "description": "Pain relief, inflammation, arthritis"
+      },
+      {
+        "token": "er",
+        "match": "Voveran",
+        "score": 90.0,
+        "generic_name": "Diclofenac Diethylamine 1.16% W/W, Thiocholchicoside 0.125% W/W, Linseed Oil 3% W/W, Methylsalicylate 10% W/W And Menthol 5% W/W Gel",
+        "brand_names": "Voveran",
+        "price": 50.0,
+        "description": "Pain relief, inflammation, arthritis"
+      },
+      {
+        "token": "er",
+        "match": "Voveran",
+        "score": 90.0,
+        "generic_name": "Diclofenac Dithylamine 1.16%W/W, Linseed Oil 3%W/W, Methyl Salicylate 10%W/W And Menthol 5%W/W Spray",
+        "brand_names": "Voveran",
+        "price": 55.0,
+        "description": "Pain relief, inflammation, arthritis"
+      },
+      {
+        "token": "er",
+        "match": "Voveran",
+        "score": 90.0,
+        "generic_name": "Diclofenac Gastro-Resistant Tablets IP 50 Mg",
+        "brand_names": "Voveran",
+        "price": 5.5,
+        "description": "Pain relief, inflammation, arthritis"
+      },
+      {
+        "token": "er",
+        "match": "Voveran",
+        "score": 90.0,
+        "generic_name": "Diclofenac Gel IP 1.16%W/W (Diclofenac Diethylamine)",
+        "brand_names": "Voveran",
+        "price": 12.0,
+        "description": "Pain relief, inflammation, arthritis"
+      },
+      {
+        "token": "er",
+        "match": "Voveran",
+        "score": 90.0,
+        "generic_name": "Diclofenac Potassium 50Mg And Metaxalone 400Mg Tablets",
+        "brand_names": "Voveran",
+        "price": 50.0,
+        "description": "Pain relief, inflammation, arthritis"
+      },
+      {
+        "token": "er",
+        "match": "Voveran",
+        "score": 90.0,
+        "generic_name": "Diclofenac Potassium 50Mg, Paracetamol 325Mg And Serratiopeptidase 10Mg Tablets",
+        "brand_names": "Voveran",
+        "price": 19.8,
+        "description": "Pain relief, inflammation, arthritis"
+      },
+      {
+        "token": "er",
+        "match": "Voveran",
+        "score": 90.0,
+        "generic_name": "Diclofenac Prolonged Release Tablets IP 75 Mg",
+        "brand_names": "Voveran",
+        "price": 10.0,
+        "description": "Pain relief, inflammation, arthritis"
+      },
+      {
+        "token": "er",
+        "match": "Voveran",
+        "score": 90.0,
+        "generic_name": "Diclofenac Sodium 2% W/V, Methyl Salicylate 10% W/V, Menthol 5%, Absolute Alcohol 10% V/V Spray",
+        "brand_names": "Voveran",
+        "price": 0.0,
+        "description": "Pain relief, inflammation, arthritis"
+      },
+      {
+        "token": "er",
+        "match": "Voveran",
+        "score": 90.0,
+        "generic_name": "Diclofenac Sodium 50Mg And Paracetamol 325Mg Tablets IP",
+        "brand_names": "Voveran",
+        "price": 9.9,
+        "description": "Pain relief, inflammation, arthritis"
+      },
+      {
+        "token": "er",
+        "match": "Voveran",
+        "score": 90.0,
+        "generic_name": "Diclofenac Sodium 50Mg And Thiocolchicoside 4Mg Tablets",
+        "brand_names": "Voveran",
+        "price": 47.0,
+        "description": "Pain relief, inflammation, arthritis"
+      },
+      {
+        "token": "er",
+        "match": "Voveran",
+        "score": 90.0,
+        "generic_name": "Diclofenac Sodium 50Mg And Thiocolchicoside 8Mg Tablets",
+        "brand_names": "Voveran",
+        "price": 60.0,
+        "description": "Pain relief, inflammation, arthritis"
+      },
+      {
+        "token": "er",
+        "match": "Voveran",
+        "score": 90.0,
+        "generic_name": "Diclofenac Sodium Injection IP 25Mg Per Ml",
+        "brand_names": "Voveran",
+        "price": 4.0,
+        "description": "Pain relief, inflammation, arthritis"
+      },
+      {
+        "token": "er",
+        "match": "Voveran",
+        "score": 90.0,
+        "generic_name": "Diclofenac Sodium Prolonged Release Tablets IP 100 Mg",
+        "brand_names": "Voveran",
+        "price": 12.1,
+        "description": "Pain relief, inflammation, arthritis"
+      },
+      {
+        "token": "er",
+        "match": "Voveran",
+        "score": 90.0,
+        "generic_name": "Diclofenac Sodium Suppositories 100Mg",
+        "brand_names": "Voveran",
+        "price": 0.0,
+        "description": "Pain relief, inflammation, arthritis"
+      },
+      {
+        "token": "er",
+        "match": "Voveran",
+        "score": 90.0,
+        "generic_name": "Serratiopeptidase 10Mg And Diclofenac Sodium 50Mg Tablets",
+        "brand_names": "Voveran",
+        "price": 15.4,
+        "description": "Pain relief, inflammation, arthritis"
+      },
+      {
+        "token": "er",
+        "match": "Voveran",
+        "score": 90.0,
+        "generic_name": "Tolperisone Hydrochloride 150Mg And Diclofenac Sodium 50Mg Tablets",
+        "brand_names": "Voveran",
+        "price": 20.0,
+        "description": "Pain relief, inflammation, arthritis"
+      },
+      {
+        "token": "er",
+        "match": "Voveran",
+        "score": 90.0,
+        "generic_name": "Tramadol Hydrochloride (IR) 50Mg And Diclofenac Sodium (SR) 75Mg Tablets",
+        "brand_names": "Voveran",
+        "price": 20.0,
+        "description": "Pain relief, inflammation, arthritis"
+      },
+      {
+        "token": "er",
+        "match": "Voveran",
+        "score": 90.0,
+        "generic_name": "Trypsin 48Mg, Bromelain 90Mg, Rutoside Trihydrate 100Mg And Diclofenac Sodium 50Mg Tablets",
+        "brand_names": "Voveran",
+        "price": 50.0,
+        "description": "Pain relief, inflammation, arthritis"
+      }
+    ],
+    "entities": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 40.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 30,
+          "score": 100
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 40.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "301dbadd-7385-41c9-a6e0-71ab101d6525",
+    "user_id": 0,
+    "filename": "uploads\\301dbadd-7385-41c9-a6e0-71ab101d6525.jpg",
+    "upload_time": "2025-11-04T17:18:49.257770",
+    "ocr_result": "STefeni Eg\nSey\nEat PBS ta uh, Vitis\nAfeDeeR.Keshwani.- . ean\n23 s-7MOLBS.PODHSDlabolology ele DaalMepanlegrallcen,\n5qoSGevioratPigatetan Distotologint kta JORAL\nSSNBRaeRettaaa,.Betglomaagaantb\ni PacsHospital,De,AgurwallsEyeHospltal,- nn , Peanae-\n7ACiSecunderabadWomensHh Mahe PeanieeY,\noe Bx,Residents.GaraHomplal seep ee\nea Msefharang EpBanaeIFOBI7F-\nfnTayourcese07n-O felt\neen. andre\nG2TAS Azewac. NEO yfNeeSe C\ni ieee ffl\nra GheeNpentbee TLeS\nLG Oh, PpCentres6e\n",
+    "matched_medicines": [
+      {
+        "token": "ele",
+        "match": "Selexipag Tablets 200Mcg",
+        "score": 90.0,
+        "generic_name": "Selexipag Tablets 200Mcg",
+        "brand_names": "Nan",
+        "price": 420.0,
+        "description": "nan"
+      },
+      {
+        "token": "ta",
+        "match": "Domstal",
+        "score": 90.0,
+        "generic_name": "Cinnarizine 20Mg And Domperidone 15Mg Tablet",
+        "brand_names": "Domstal",
+        "price": 10.0,
+        "description": "Nausea, vomiting, gastric motility"
+      },
+      {
+        "token": "ta",
+        "match": "Domstal",
+        "score": 90.0,
+        "generic_name": "Domperidone 10Mg And Paracetamol 325Mg Tablets",
+        "brand_names": "Domstal",
+        "price": 0.0,
+        "description": "Nausea, vomiting, gastric motility"
+      },
+      {
+        "token": "ta",
+        "match": "Domstal",
+        "score": 90.0,
+        "generic_name": "Domperidone Suspension IP 5Mg Per 5Ml",
+        "brand_names": "Domstal",
+        "price": 13.0,
+        "description": "Nausea, vomiting, gastric motility"
+      },
+      {
+        "token": "ta",
+        "match": "Domstal",
+        "score": 90.0,
+        "generic_name": "Domperidone Tablets IP 10 Mg",
+        "brand_names": "Domstal",
+        "price": 4.4,
+        "description": "Nausea, vomiting, gastric motility"
+      },
+      {
+        "token": "ta",
+        "match": "Domstal",
+        "score": 90.0,
+        "generic_name": "Esomeprazole 40Mg (Enteric-Coated) And Domperidone 30Mg (Sustained Release) Capsules",
+        "brand_names": "Domstal",
+        "price": 22.0,
+        "description": "Nausea, vomiting, gastric motility"
+      },
+      {
+        "token": "ta",
+        "match": "Domstal",
+        "score": 90.0,
+        "generic_name": "Ilaprazole (Gastro-Resistant) 10Mg And Domperidone (Prolonged Release) 30Mg Capsules",
+        "brand_names": "Domstal",
+        "price": 35.0,
+        "description": "Nausea, vomiting, gastric motility"
+      },
+      {
+        "token": "ta",
+        "match": "Domstal",
+        "score": 90.0,
+        "generic_name": "Naproxen 250 Mg And Domperidone 10 Mg Tablet",
+        "brand_names": "Domstal",
+        "price": 30.0,
+        "description": "Nausea, vomiting, gastric motility"
+      },
+      {
+        "token": "ta",
+        "match": "Domstal",
+        "score": 90.0,
+        "generic_name": "Naproxen 500 Mg And Domperidone 10 Mg Tablet",
+        "brand_names": "Domstal",
+        "price": 52.0,
+        "description": "Nausea, vomiting, gastric motility"
+      },
+      {
+        "token": "ta",
+        "match": "Domstal",
+        "score": 90.0,
+        "generic_name": "Omeprazole 20Mg And Domperidone 10Mg Capsules IP",
+        "brand_names": "Domstal",
+        "price": 11.0,
+        "description": "Nausea, vomiting, gastric motility"
+      },
+      {
+        "token": "ta",
+        "match": "Domstal",
+        "score": 90.0,
+        "generic_name": "Omeprazole Gastro-Resistant 20Mg And Domperidone Sustained Release 30Mg Capsules",
+        "brand_names": "Domstal",
+        "price": 27.5,
+        "description": "Nausea, vomiting, gastric motility"
+      },
+      {
+        "token": "ta",
+        "match": "Domstal",
+        "score": 90.0,
+        "generic_name": "Pantoprazole 20Mg (Gastro-Resistant) And Domperidone 10Mg (Prolonged Release) Capsules IP",
+        "brand_names": "Domstal",
+        "price": 20.0,
+        "description": "Nausea, vomiting, gastric motility"
+      },
+      {
+        "token": "ta",
+        "match": "Domstal",
+        "score": 90.0,
+        "generic_name": "Pantoprazole 40Mg (Gastro-Resistant) And Domperidone 30Mg (Prolonged Release) Capsules IP",
+        "brand_names": "Domstal",
+        "price": 22.0,
+        "description": "Nausea, vomiting, gastric motility"
+      },
+      {
+        "token": "ta",
+        "match": "Domstal",
+        "score": 90.0,
+        "generic_name": "Pantoprazole 40Mg And Domperidone 10Mg Capsules",
+        "brand_names": "Domstal",
+        "price": 0.0,
+        "description": "Nausea, vomiting, gastric motility"
+      },
+      {
+        "token": "ta",
+        "match": "Domstal",
+        "score": 90.0,
+        "generic_name": "Rabeprazole 20Mg (Enteric Coated) And Domperidone 30Mg (Sustained Release) Capsules",
+        "brand_names": "Domstal",
+        "price": 18.0,
+        "description": "Nausea, vomiting, gastric motility"
+      },
+      {
+        "token": "ta",
+        "match": "Domstal",
+        "score": 90.0,
+        "generic_name": "Rabeprazole 20Mg And Domperidone 10Mg Capsules",
+        "brand_names": "Domstal",
+        "price": 22.0,
+        "description": "Nausea, vomiting, gastric motility"
+      },
+      {
+        "token": "ta",
+        "match": "Domstal",
+        "score": 90.0,
+        "generic_name": "Ranitidine 150Mg And Domperidone 10Mg Tablets",
+        "brand_names": "Domstal",
+        "price": 15.0,
+        "description": "Nausea, vomiting, gastric motility"
+      }
+    ],
+    "entities": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 40.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 17,
+          "score": 100
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 40.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "9cd26dfd-24c1-477f-9d6a-f6eeb99ed983",
+    "user_id": 0,
+    "filename": "uploads\\9cd26dfd-24c1-477f-9d6a-f6eeb99ed983.jpg",
+    "upload_time": "2025-11-04T17:34:57.453723",
+    "ocr_result": "STefeni Eg\nSey\nEat PBS ta uh, Vitis\nAfeDeeR.Keshwani.- . ean\n23 s-7MOLBS.PODHSDlabolology ele DaalMepanlegrallcen,\n5qoSGevioratPigatetan Distotologint kta JORAL\nSSNBRaeRettaaa,.Betglomaagaantb\ni PacsHospital,De,AgurwallsEyeHospltal,- nn , Peanae-\n7ACiSecunderabadWomensHh Mahe PeanieeY,\noe Bx,Residents.GaraHomplal seep ee\nea Msefharang EpBanaeIFOBI7F-\nfnTayourcese07n-O felt\neen. andre\nG2TAS Azewac. NEO yfNeeSe C\ni ieee ffl\nra GheeNpentbee TLeS\nLG Oh, PpCentres6e\n",
+    "matched_medicines": [
+      {
+        "token": "ele",
+        "match": "Selexipag Tablets 200Mcg",
+        "score": 90.0,
+        "generic_name": "Selexipag Tablets 200Mcg",
+        "brand_names": "Nan",
+        "price": 420.0,
+        "description": "nan"
+      },
+      {
+        "token": "ta",
+        "match": "Domstal",
+        "score": 90.0,
+        "generic_name": "Cinnarizine 20Mg And Domperidone 15Mg Tablet",
+        "brand_names": "Domstal",
+        "price": 10.0,
+        "description": "Nausea, vomiting, gastric motility"
+      },
+      {
+        "token": "ta",
+        "match": "Domstal",
+        "score": 90.0,
+        "generic_name": "Domperidone 10Mg And Paracetamol 325Mg Tablets",
+        "brand_names": "Domstal",
+        "price": 0.0,
+        "description": "Nausea, vomiting, gastric motility"
+      },
+      {
+        "token": "ta",
+        "match": "Domstal",
+        "score": 90.0,
+        "generic_name": "Domperidone Suspension IP 5Mg Per 5Ml",
+        "brand_names": "Domstal",
+        "price": 13.0,
+        "description": "Nausea, vomiting, gastric motility"
+      },
+      {
+        "token": "ta",
+        "match": "Domstal",
+        "score": 90.0,
+        "generic_name": "Domperidone Tablets IP 10 Mg",
+        "brand_names": "Domstal",
+        "price": 4.4,
+        "description": "Nausea, vomiting, gastric motility"
+      },
+      {
+        "token": "ta",
+        "match": "Domstal",
+        "score": 90.0,
+        "generic_name": "Esomeprazole 40Mg (Enteric-Coated) And Domperidone 30Mg (Sustained Release) Capsules",
+        "brand_names": "Domstal",
+        "price": 22.0,
+        "description": "Nausea, vomiting, gastric motility"
+      },
+      {
+        "token": "ta",
+        "match": "Domstal",
+        "score": 90.0,
+        "generic_name": "Ilaprazole (Gastro-Resistant) 10Mg And Domperidone (Prolonged Release) 30Mg Capsules",
+        "brand_names": "Domstal",
+        "price": 35.0,
+        "description": "Nausea, vomiting, gastric motility"
+      },
+      {
+        "token": "ta",
+        "match": "Domstal",
+        "score": 90.0,
+        "generic_name": "Naproxen 250 Mg And Domperidone 10 Mg Tablet",
+        "brand_names": "Domstal",
+        "price": 30.0,
+        "description": "Nausea, vomiting, gastric motility"
+      },
+      {
+        "token": "ta",
+        "match": "Domstal",
+        "score": 90.0,
+        "generic_name": "Naproxen 500 Mg And Domperidone 10 Mg Tablet",
+        "brand_names": "Domstal",
+        "price": 52.0,
+        "description": "Nausea, vomiting, gastric motility"
+      },
+      {
+        "token": "ta",
+        "match": "Domstal",
+        "score": 90.0,
+        "generic_name": "Omeprazole 20Mg And Domperidone 10Mg Capsules IP",
+        "brand_names": "Domstal",
+        "price": 11.0,
+        "description": "Nausea, vomiting, gastric motility"
+      },
+      {
+        "token": "ta",
+        "match": "Domstal",
+        "score": 90.0,
+        "generic_name": "Omeprazole Gastro-Resistant 20Mg And Domperidone Sustained Release 30Mg Capsules",
+        "brand_names": "Domstal",
+        "price": 27.5,
+        "description": "Nausea, vomiting, gastric motility"
+      },
+      {
+        "token": "ta",
+        "match": "Domstal",
+        "score": 90.0,
+        "generic_name": "Pantoprazole 20Mg (Gastro-Resistant) And Domperidone 10Mg (Prolonged Release) Capsules IP",
+        "brand_names": "Domstal",
+        "price": 20.0,
+        "description": "Nausea, vomiting, gastric motility"
+      },
+      {
+        "token": "ta",
+        "match": "Domstal",
+        "score": 90.0,
+        "generic_name": "Pantoprazole 40Mg (Gastro-Resistant) And Domperidone 30Mg (Prolonged Release) Capsules IP",
+        "brand_names": "Domstal",
+        "price": 22.0,
+        "description": "Nausea, vomiting, gastric motility"
+      },
+      {
+        "token": "ta",
+        "match": "Domstal",
+        "score": 90.0,
+        "generic_name": "Pantoprazole 40Mg And Domperidone 10Mg Capsules",
+        "brand_names": "Domstal",
+        "price": 0.0,
+        "description": "Nausea, vomiting, gastric motility"
+      },
+      {
+        "token": "ta",
+        "match": "Domstal",
+        "score": 90.0,
+        "generic_name": "Rabeprazole 20Mg (Enteric Coated) And Domperidone 30Mg (Sustained Release) Capsules",
+        "brand_names": "Domstal",
+        "price": 18.0,
+        "description": "Nausea, vomiting, gastric motility"
+      },
+      {
+        "token": "ta",
+        "match": "Domstal",
+        "score": 90.0,
+        "generic_name": "Rabeprazole 20Mg And Domperidone 10Mg Capsules",
+        "brand_names": "Domstal",
+        "price": 22.0,
+        "description": "Nausea, vomiting, gastric motility"
+      },
+      {
+        "token": "ta",
+        "match": "Domstal",
+        "score": 90.0,
+        "generic_name": "Ranitidine 150Mg And Domperidone 10Mg Tablets",
+        "brand_names": "Domstal",
+        "price": 15.0,
+        "description": "Nausea, vomiting, gastric motility"
+      }
+    ],
+    "entities": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 40.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 17,
+          "score": 100
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 40.0,
+    "risk_level": "HIGH"
+  },
+  {
+    "prescription_id": "65aaf1b5-9988-4411-bcbc-8f68a59ca887",
+    "user_id": 0,
+    "filename": "uploads\\65aaf1b5-9988-4411-bcbc-8f68a59ca887.jpg",
+    "upload_time": "2025-11-04T22:51:36.489319",
+    "ocr_result": "STefeni Eg\nSey\nEat PBS ta uh, Vitis\nAfeDeeR.Keshwani.- . ean\n23 s-7MOLBS.PODHSDlabolology ele DaalMepanlegrallcen,\n5qoSGevioratPigatetan Distotologint kta JORAL\nSSNBRaeRettaaa,.Betglomaagaantb\ni PacsHospital,De,AgurwallsEyeHospltal,- nn , Peanae-\n7ACiSecunderabadWomensHh Mahe PeanieeY,\noe Bx,Residents.GaraHomplal seep ee\nea Msefharang EpBanaeIFOBI7F-\nfnTayourcese07n-O felt\neen. andre\nG2TAS Azewac. NEO yfNeeSe C\ni ieee ffl\nra GheeNpentbee TLeS\nLG Oh, PpCentres6e\n",
+    "matched_medicines": [
+      {
+        "token": "eat",
+        "match": "Clopilet",
+        "score": 72.0,
+        "generic_name": "Atorvastatin 10Mg And Clopidogrel 75Mg Capsules",
+        "brand_names": "Clopilet",
+        "price": 38.5,
+        "description": "Prevents blood clots after heart attack/stroke"
+      },
+      {
+        "token": "eat",
+        "match": "Clopilet",
+        "score": 72.0,
+        "generic_name": "Atorvastatin 10Mg, Aspirin 75Mg And Clopidogrel 75Mg Capsules",
+        "brand_names": "Clopilet",
+        "price": 38.0,
+        "description": "Prevents blood clots after heart attack/stroke"
+      },
+      {
+        "token": "eat",
+        "match": "Clopilet",
+        "score": 72.0,
+        "generic_name": "Atorvastatin 20Mg And Clopidogrel 75Mg Capsules",
+        "brand_names": "Clopilet",
+        "price": 38.5,
+        "description": "Prevents blood clots after heart attack/stroke"
+      },
+      {
+        "token": "eat",
+        "match": "Clopilet",
+        "score": 72.0,
+        "generic_name": "Atorvastatin 20Mg, Clopidogrel 75Mg And Aspirin 75Mg Capsules",
+        "brand_names": "Clopilet",
+        "price": 44.0,
+        "description": "Prevents blood clots after heart attack/stroke"
+      },
+      {
+        "token": "eat",
+        "match": "Clopilet",
+        "score": 72.0,
+        "generic_name": "Clopidogrel 150Mg Tablets",
+        "brand_names": "Clopilet",
+        "price": 36.0,
+        "description": "Prevents blood clots after heart attack/stroke"
+      },
+      {
+        "token": "eat",
+        "match": "Clopilet",
+        "score": 72.0,
+        "generic_name": "Clopidogrel 75Mg And Aspirin 150Mg Capsules",
+        "brand_names": "Clopilet",
+        "price": 62.0,
+        "description": "Prevents blood clots after heart attack/stroke"
+      },
+      {
+        "token": "eat",
+        "match": "Clopilet",
+        "score": 72.0,
+        "generic_name": "Clopidogrel 75Mg And Aspirin 75Mg Tablets IP",
+        "brand_names": "Clopilet",
+        "price": 21.0,
+        "description": "Prevents blood clots after heart attack/stroke"
+      },
+      {
+        "token": "eat",
+        "match": "Clopilet",
+        "score": 72.0,
+        "generic_name": "Clopidogrel Tablets IP 75Mg",
+        "brand_names": "Clopilet",
+        "price": 18.7,
+        "description": "Prevents blood clots after heart attack/stroke"
+      }
+    ],
+    "entities": [],
+    "status": "rejected_fake",
+    "admin_verified": false,
+    "admin_notes": null,
+    "verification_time": null,
+    "validation_result": {
+      "is_authentic": false,
+      "confidence_score": 40.0,
+      "validation_checks": [
+        {
+          "check": "date_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "doctor_present",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "dose_pattern",
+          "found": 0,
+          "score": 0
+        },
+        {
+          "check": "medicine_matches",
+          "found": 8,
+          "score": 100
+        },
+        {
+          "check": "image_quality",
+          "dimensions": "720x1280",
+          "score": 100
+        }
+      ],
+      "warnings": [
+        "Low confidence: missing date/doctor/dose/medicine matches or image quality is poor."
+      ],
+      "risk_level": "HIGH"
+    },
+    "is_authentic": false,
+    "confidence_score": 40.0,
+    "risk_level": "HIGH"
+  }
+]

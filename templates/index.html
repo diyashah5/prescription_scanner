@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% if admin_mode %}Admin Login{% elif show_login_only %}User Login{% elif show_scanner %}Prescription Scanner{% else %}User Portal{% endif %}</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    {% if admin_mode %}
+    <link rel="stylesheet" href="/static/admin-styles.css">
+    {% else %}
+    <link rel="stylesheet" href="/static/user-portal-styles.css">
+    {% endif %}
+</head>
+<body class="{% if admin_mode %}admin-mode{% elif show_login_only %}login-only{% elif show_scanner %}scanner-only{% else %}default-mode{% endif %}" data-admin-mode="{% if admin_mode %}true{% else %}false{% endif %}">
+    {% if admin_mode %}
+    <div class="center-wrapper" id="admin-center-wrapper">
+        <h2 class="admin-title" id="admin-title">Admin Panel</h2>
+        <div class="admin-login-section" id="admin-login-section">
+            <div class="auth-tabs">
+                <button class="auth-tab-btn active" data-auth="admin-login">Admin Login</button>
+                <button class="auth-tab-btn" data-auth="admin-register">Register</button>
+            </div>
+            <div id="admin-login-form" class="auth-form" style="display:block;">
+                <h3>Admin Portal</h3>
+                <div class="form-group">
+                    <label for="admin-email">Email</label>
+                    <input type="email" id="admin-email" placeholder="Enter admin email">
+                </div>
+                <div class="form-group">
+                    <label for="admin-login-password">Password</label>
+                    <input type="password" id="admin-login-password" placeholder="Enter password">
+                </div>
+                <button type="button" id="admin-login-btn" class="btn">Login</button>
+                <p id="admin-login-error" class="error-message" style="display:none; margin-top:8px;"></p>
+            </div>
+            <div id="admin-register-form" class="auth-form" style="display:none;">
+                <h3>Admin Registration</h3>
+                <div class="form-group">
+                    <label for="admin-reg-fullname">Full Name</label>
+                    <input type="text" id="admin-reg-fullname" placeholder="Enter your full name">
+                </div>
+                <div class="form-group">
+                    <label for="admin-reg-email">Email</label>
+                    <input type="email" id="admin-reg-email" placeholder="Enter your email">
+                </div>
+                <div class="form-group">
+                    <label for="admin-reg-password">Password</label>
+                    <input type="password" id="admin-reg-password" placeholder="Enter password">
+                </div>
+                <button type="button" id="admin-register-btn" class="btn">Register</button>
+                <p id="admin-register-error" class="error-message" style="display:none; margin-top:8px;"></p>
+            </div>
+        </div>
+        
+        <div id="admin-dashboard" class="admin-dashboard" style="display:none;">
+            <div class="dashboard-header">
+                <h1>Admin Dashboard</h1>
+                <div class="admin-info">
+                    <span id="admin-welcome">Welcome, Admin</span>
+                    <button type="button" id="admin-logout-btn" class="btn btn-secondary">Logout</button>
+                </div>
+            </div>
+            
+            <div class="dashboard-content">
+                <div class="dashboard-section">
+                    <h2>Pending Prescription Approvals</h2>
+                    <div id="pending-prescriptions" class="prescriptions-list">
+                        <p class="no-prescriptions">No pending prescriptions</p>
+                    </div>
+                </div>
+                
+                <div class="dashboard-section">
+                    <h2>Approval History</h2>
+                    <div id="approval-history" class="prescriptions-list">
+                        <p class="no-prescriptions">No approval history</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Prescription Modal -->
+        <div id="prescription-modal" class="modal" style="display:none;">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>Prescription Details</h3>
+                    <span class="close" id="close-modal-btn">&times;</span>
+                </div>
+                <div class="modal-body">
+                    <div class="prescription-info">
+                        <div class="info-row">
+                            <label>Patient Name:</label>
+                            <span id="modal-patient-name"></span>
+                        </div>
+                        <div class="info-row">
+                            <label>Submission Date:</label>
+                            <span id="modal-submission-date"></span>
+                        </div>
+                        <div class="info-row">
+                            <label>Extracted Text:</label>
+                            <div id="modal-extracted-text" class="extracted-text-display"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="medicines-section">
+                        <h4>Medicines for Approval</h4>
+                        <div id="modal-medicines-list" class="medicines-approval-list"></div>
+                    </div>
+                    
+                    <div class="modal-actions">
+                        <button id="approve-all-btn" class="btn btn-success">Approve All</button>
+                        <button id="reject-all-btn" class="btn btn-danger">Reject All</button>
+                        <button id="close-modal-btn" class="btn btn-secondary">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    {% endif %}
+    
+    
+    {% if show_login_only %}
+    <!-- User Login Only -->
+    <div class="user-container" style="display:block;">
+        <h1 class="portal-heading">User Panel</h1>
+        <div class="user-card">
+            <div class="tabs">
+                <button class="tab auth-tab-btn active" data-auth="login">LOGIN</button>
+                <button class="tab auth-tab-btn" data-auth="register">REGISTER</button>
+            </div>
+            <div id="login-form" class="form-content auth-form" style="display:block;">
+                <h2 class="form-title">User Portal</h2>
+                <label>Email</label>
+                <input type="email" id="user-email" placeholder="Enter your email">
+                <label>Password</label>
+                <input type="password" id="user-password" placeholder="Enter password">
+                <button type="button" class="login-btn" id="user-login-btn">LOGIN</button>
+                <p id="user-login-error" class="error-message" style="display:none; margin-top:8px;"></p>
+            </div>
+            <div id="register-form" class="form-content auth-form" style="display:none;">
+                <h2 class="form-title">User Registration</h2>
+                <label>Full Name</label>
+                <input type="text" id="reg-fullname" placeholder="Enter your full name">
+                <label>Email</label>
+                <input type="email" id="reg-email" placeholder="Enter your email">
+                <label>Password</label>
+                <input type="password" id="reg-password" placeholder="Enter password">
+                <button type="button" class="login-btn" id="user-register-btn">REGISTER</button>
+                <p id="user-register-error" class="error-message" style="display:none; margin-top:8px;"></p>
+            </div>
+        </div>
+    </div>
+{% elif show_scanner %}
+    <!-- Prescription Scanner -->
+    <div id="scanner-tab" class="tab-content" style="display:block;">
+        <!-- Welcome Header -->
+        <div class="welcome-box">
+            <div class="welcome-content">
+                <h1>Welcome to Prescription Scanner</h1>
+                <p>Upload and analyze your prescription images</p>
+            </div>
+            <div class="welcome-buttons">
+                <button class="btn btn-secondary" onclick="handleLogout()">Logout</button>
+                <button class="btn btn-primary" onclick="showCart()">🛒 View Cart</button>
+            </div>
+        </div>
+        
+        <div class="scanner-container">
+            <p>Upload a prescription image to extract and match medicines</p>
+            
+            <div class="upload-container" id="upload-container" onclick="document.getElementById('file-input').click()">
+                <div class="upload-icon">📄</div>
+                <p class="upload-text">Drag & drop your prescription image here or click to browse files (JPG, PNG, etc.)</p>
+                <p class="file-info" id="file-info"></p>
+                <input type="file" id="file-input" accept="image/*">
+                <img id="preview" alt="Preview" style="display: none;">
+            </div>
+            
+            <div class="button-container">
+                <button type="button" id="process-btn" class="btn btn-primary">Process Prescription</button>
+                <button type="button" id="reset-btn" class="btn btn-secondary">Reset</button>
+            </div>
+            
+            <div class="loading" style="display: none;">
+                <div class="spinner"></div>
+                <p>Processing your prescription...</p>
+            </div>
+            
+            <div class="error-message" style="display: none;"></div>
+            
+            <div id="results" style="display: none;">
+                <h3>Prescription Analysis Results</h3>
+                
+                <div class="result-section">
+                    <h4>Extracted Text</h4>
+                    <div id="extracted-text" class="extracted-text-display"></div>
+                </div>
+                
+                <div class="result-section">
+                    <h4>Detected Medicines</h4>
+                    <div id="matched-meds" class="medicines-list"></div>
+                </div>
+            </div>
+        </div>
+        
+        <div id="success-message" class="success-message" style="display: none;"></div>
+        
+        <div id="floating-cart-btn" class="floating-cart-button" style="display: none;" onclick="showCart()">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="9" cy="21" r="1"></circle>
+                <circle cx="20" cy="21" r="1"></circle>
+                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+            </svg>
+            <span>View Cart</span>
+            <div class="cart-count" id="cart-count">0</div>
+        </div>
+                
+        <div id="cart-modal" class="modal" style="display: none;">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Your Cart</h2>
+                    <span class="close" id="cart-close">&times;</span>
+                </div>
+                <div class="modal-body">
+                    <div id="cart-items" class="cart-items"></div>
+                    <div class="cart-total">
+                        <h3>Total: <span id="cart-total">₹0.00</span></h3>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <div id="approval-message" style="display: none; margin-bottom: 10px; padding: 10px; background: #fff3cd; border: 1px solid #ffeaa7; border-radius: 5px; color: #856404;">
+                        <strong>Note:</strong> Medicines are pending admin approval. You can purchase after approval.
+                    </div>
+                    <button id="proceed-to-buy" class="btn btn-primary" disabled>Proceed to Buy (Admin Approval Required)</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    {% endif %}
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
