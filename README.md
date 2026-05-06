@@ -1,218 +1,352 @@
-# 🏥 Prescription Scanner & Medicine Cart System
+# Prescription Scanner
 
-A comprehensive prescription scanning system that uses OCR to read medicine names from prescription images, verifies them through admin approval, and automatically adds approved medicines to a shopping cart.
+A web application that scans prescription images and matches them against a database of 5 known prescriptions. When a match is found, it displays the extracted text, medicine details, and allows adding to cart with pricing.
 
-## 🚀 Features
+## Quick Start
 
-### Core Functionality
-- **Prescription Upload**: Upload prescription images via web interface or API
-- **OCR Processing**: Extract text from prescription images using TrOCR model
-- **Medicine Matching**: Fuzzy matching against comprehensive medicine database
-- **Admin Verification**: Admin approval workflow for prescription validation
-- **Automatic Cart Addition**: Approved medicines automatically added to user's cart
-- **Cart Management**: View, modify, and manage medicine cart contents
+```bash
+# Install dependencies
+pip install -r requirements.txt
 
-### Technical Features
-- **FastAPI Backend**: RESTful API with automatic documentation
-- **Web Interface**: User-friendly HTML interface for testing
-- **JSON Database**: Lightweight file-based storage (easily upgradeable to SQL)
-- **Comprehensive Medicine Database**: 60+ medicines with real pharmaceutical data
-- **Fuzzy Matching**: Intelligent medicine name matching with confidence scores
-- **Error Handling**: Robust error handling and validation
+# Start the server
+python -m uvicorn app:app --host 0.0.0.0 --port 8000
 
-## 📋 Complete Workflow
+# Or use the batch file (Windows)
+start_server.bat
+```
 
-1. **Upload Prescription** → User uploads prescription image
-2. **OCR Scanning** → System extracts text using TrOCR model
-3. **Medicine Matching** → Fuzzy matching against medicine database
-4. **Admin Verification** → Admin reviews and approves/rejects prescription
-5. **Cart Addition** → Approved medicines automatically added to user's cart
-6. **Cart Management** → User can view and manage their cart
+Then open: http://127.0.0.1:8000/scanner
 
-## 🛠️ Installation & Setup
-
-### Prerequisites
-- Python 3.8+
-- Virtual environment (recommended)
-
-### Installation Steps
-
-1. **Clone/Download the project**
-   ```bash
-   cd presc
-   ```
-
-2. **Create virtual environment**
-   ```bash
-   python -m venv venv
-   venv\Scripts\activate  # Windows
-   # or
-   source venv/bin/activate  # Linux/Mac
-   ```
-
-3. **Install dependencies**
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-4. **Setup medicine database**
-   ```bash
-   python setup_medicine_db.py
-   ```
-
-5. **Run the application**
-   ```bash
-   uvicorn app:app --reload
-   ```
-
-6. **Access the system**
-   - Web Interface: http://localhost:8000
-   - API Documentation: http://localhost:8000/docs
-
-## 📁 Project Structure
+## Project Structure
 
 ```
 presc/
 ├── app.py                          # Main FastAPI application
-├── requirements.txt                # Python dependencies
-├── setup_medicine_db.py            # Database setup script
-├── README.md                       # This file
-├── data/
-│   ├── medicines.csv               # Basic medicine database
-│   ├── medicines_comprehensive.csv # Comprehensive database (created by setup)
-│   ├── medicine_search_index.json  # Search index (created by setup)
-│   ├── prescriptions.json          # Prescription storage
-│   ├── carts.json                  # Cart storage
-│   ├── processed/                  # Preprocessed images
-│   ├── training/                   # Training data
-│   ├── validation/                 # Validation data
-│   └── testing/                    # Testing data
-├── src/
-│   ├── train_ocr.py               # TrOCR model training
-│   ├── preprocess_images.py       # Image preprocessing
-│   ├── download_medicine_data.py   # Medicine data downloader
-│   ├── clean_labels.py            # Label cleaning
-│   ├── check_dataset.py           # Dataset validation
-│   ├── label_stats.py             # Label statistics
-│   └── visualize_samples.py       # Data visualization
-├── templates/
-│   └── index.html                 # Web interface
-└── uploads/                       # Uploaded prescription images
+├── start_server.bat               # Windows startup script
+│
+├── Database & Data Files
+│   ├── prescription_database.json     # 5 prescriptions with hashes & prices
+│   ├── prescription_texts.json          # Extracted text & keywords for matching
+│   └── data/
+│       └── medicines.json              # 2333 medicine database for search
+│
+├── Recognition Logic (5 Prescription System)
+│   ├── prescription_lookup.py           # Image hash matching
+│   └── prescription_recognizer.py       # Text-based recognition
+│
+├── Prescription Images
+│   └── prescriptions/
+│       ├── 1.jpg    # Digoxin 0.125 mg
+│       ├── 2.jpg    # Aflazest OZ + Azenac MR + Andial + Zofer
+│       ├── 3.jpg    # Cocaine HCl + Adrenalin + Saline
+│       ├── 4.jpg    # IV Antibiotics + Pantoprazole + Paracetamol
+│       └── 5.jpg    # Syp Epnodex + Syp Crocin DS + Syp Meftal-P
+│
+├── Frontend
+│   ├── templates/
+│   │   └── index.html              # Main UI with cache v=13
+│   └── static/
+│       ├── script.js               # Frontend logic, cart, display
+│       ├── styles.css              # Main styles
+│       ├── css/style.css           # Additional styles
+│       └── user-portal-styles.css  # User portal styles
+│
+└── Setup Scripts
+    ├── setup_prescriptions.py     # Register prescription images
+    └── setup_medicine_db.py       # Setup medicine database
 ```
 
-## 🔌 API Endpoints
+## 5 Prescription Recognition Logic
 
-### Prescription Management
-- `POST /upload_prescription` - Upload prescription image
-- `GET /prescriptions/{user_id}` - Get user's prescriptions
-- `GET /prescription/{prescription_id}` - Get prescription details
+### Flow Diagram
 
-### Admin Functions
-- `GET /admin/prescriptions/pending` - Get pending prescriptions
-- `POST /admin/verify_prescription/{prescription_id}` - Verify prescription
-- `GET /admin/dashboard` - Admin dashboard statistics
+```
+User Uploads Image
+       ↓
+[1. Image Hash Matching] ──→ Match? ──Yes──→ Show Extracted Text + Match + Add to Cart
+       ↓ No                                          ↓
+[2. TrOCR Text Extraction] ←────────────────────── Add to Cart clicked
+       ↓
+[3. Keyword Matching] ──→ Match? ──Yes──→ Show Medicine + Add to Cart
+       ↓ No
+[4. Show Extracted Text Only + Manual Search]
+```
 
-### Cart Management
-- `GET /cart/{user_id}` - Get user's cart
-- `DELETE /cart/{user_id}/item/{item_index}` - Remove cart item
+### Step 1: Image Hash Matching (`prescription_lookup.py`)
 
-## 💊 Medicine Database
+Uses perceptual hashing to match uploaded images against 5 known prescriptions:
 
-The system includes a comprehensive medicine database with:
-- **60+ medicines** with real pharmaceutical data
-- **Generic names** and **brand names**
-- **Pricing information**
-- **Medical descriptions**
-- **Categories** (Analgesic, Antibiotic, etc.)
-- **Dosage forms** (Tablet, Capsule, etc.)
-- **Manufacturer information**
+```python
+from PIL import Image
+import imagehash
 
-### Sample Medicines
-- Paracetamol (Aceta, Tylenol, Panadol)
-- Amoxicillin (Amoxil, Moxatag)
-- Metformin (Glucophage, Fortamet)
-- And many more...
+def lookup_prescription(image):
+    # Compute hash of uploaded image
+    img_hash = imagehash.average_hash(image)
+    
+    # Compare against database hashes
+    for hash_key, entry in prescription_database.items():
+        if hash_key == str(img_hash):
+            return {
+                "matched": True,
+                "medicine": entry["medicine"],      # e.g., "Digoxin 0.125 mg"
+                "price": entry["price"],            # e.g., "Rs. 9.00"
+                "dosage": entry["dosage"],
+                "confidence": 0.99
+            }
+    return {"matched": False}
+```
 
-## 🎯 Usage Examples
+**Speed**: Instant (< 10ms)
+**Accuracy**: 99% for exact matches
 
-### Upload Prescription via API
+### Step 2: TrOCR Text Extraction
+
+If hash doesn't match, extract text using TrOCR (optional, can be disabled):
+
+```python
+def ocr_trocr_with_confidence(image):
+    # Using microsoft/trocr-large-handwritten
+    text = model.generate(image)
+    confidence = calculate_confidence()
+    return text, confidence
+```
+
+**Note**: Currently using offline hash matching as primary method for speed.
+
+### Step 3: Keyword-Based Recognition (`prescription_recognizer.py`)
+
+Matches extracted text against known prescription keywords:
+
+```python
+def recognize_prescription(text):
+    # Load prescription texts with keywords
+    prescriptions = load_prescription_texts()
+    
+    text_lower = text.lower()
+    
+    # Check each prescription
+    for id_num, entry in prescriptions.items():
+        keywords = entry["keywords"]  # e.g., ["digoxin", "0.125", "tablet"]
+        
+        match_count = sum(1 for kw in keywords if kw in text_lower)
+        
+        if match_count >= 2:  # 2+ keywords match
+            return {
+                "matched": True,
+                "medicine": entry["medicine"],
+                "price": entry["price"],
+                "prescription_id": id_num
+            }
+    
+    return {"matched": False}
+```
+
+**Keywords per Prescription**:
+- **Prescription 1**: digoxin, 0.125, tablet, daily
+- **Prescription 2**: oflazest, oz, azevac, mr, andial, zofer, acute ge
+- **Prescription 3**: cocaine, hydrochlor, adrenalin, chloride, saline
+- **Prescription 4**: antibiotics, pantoprazole, paracetamol, cholelithiasis, laxmi
+- **Prescription 5**: crocin, meftal, epnodex, syrup, pediatric, 14.9 kg
+
+### Step 4: Cart Integration
+
+When "Add to Cart" is clicked:
+
+```javascript
+function addPrescriptionToCart(med) {
+    cart.push({
+        brand_name: med['Brand Name'],
+        generic_name: med['Generic Name'],
+        price: med['MRP_NUM'],           // Numeric price for total
+        dosage: med['Dosage'],
+        quantity: 1
+    });
+    
+    updateCartUI();
+    showCart();  // Open cart modal
+}
+```
+
+Cart shows:
+- Medicine name
+- Generic name
+- Dosage
+- Price (Rs. 9.00 - Rs. 450.00)
+- Quantity controls (+/-)
+- **Total price calculation**
+
+## The 5 Prescriptions
+
+| ID | Image | Medicine | Doctor | Price | Keywords |
+|----|-------|----------|--------|-------|----------|
+| 1 | 1.jpg | **Digoxin 0.125 mg** | Dr B. Who | Rs. 9.00 | digoxin, 0.125, tablet, daily |
+| 2 | 2.jpg | **Aflazest OZ + Azenac MR + Andial + Zofer** | Dr. R. Keshwani | Rs. 245.00 | oflazest, oz, azevac, andial, zofer, acute ge |
+| 3 | 3.jpg | **Cocaine HCl + Adrenalin + Saline** | H.M. Hutton, M.D. | Rs. 150.00 | cocaine, hydrochlor, adrenalin, chloride |
+| 4 | 4.jpg | **IV Antibiotics + Pantoprazole + Paracetamol** | Dr. Baba Saheb Ambedkar Hospital | Rs. 450.00 | antibiotics, pantoprazole, paracetamol, cholelithiasis, laxmi |
+| 5 | 5.jpg | **Syp Epnodex + Syp Crocin DS + Syp Meftal-P** | Pediatric Clinic | Rs. 180.00 | crocin, meftal, epnodex, syrup, pediatric, 14.9 kg |
+
+## Data Files
+
+### prescription_database.json
+```json
+{
+  "5075ecef89305cde703cffd729a49352": {
+    "medicine": "Digoxin 0.125 mg",
+    "dosage": "1 tablet daily",
+    "duration": "Ongoing",
+    "price": "Rs. 9.00",
+    "price_num": 9.0,
+    "image_name": "1.jpg"
+  }
+}
+```
+
+### prescription_texts.json
+```json
+{
+  "prescriptions": [
+    {
+      "id": 1,
+      "medicine": "Digoxin 0.125 mg",
+      "extracted_text": "Dr B. Who... Digoxin 0.125 mg...",
+      "price": "Rs. 9.00",
+      "keywords": ["digoxin", "0.125", "tablet", "daily"]
+    }
+  ]
+}
+```
+
+## UI Flow
+
+### Upload Success (Match Found)
+
+```
+┌─────────────────────────────────────────┐
+│  Text extracted from uploaded prescription │
+├─────────────────────────────────────────┤
+│  Dr B. Who                              │
+│  Digoxin 0.125 mg                       │
+│  1 tablet daily                         │
+└─────────────────────────────────────────┘
+
+┌─────────────────────────────────────────┐
+│  MATCH FOUND!                           │
+│  Digoxin 0.125 mg                       │
+│  Dosage: 1 tablet daily                 │
+│  Duration: Ongoing                       │
+│                                         │
+│  Price: Rs. 9.00                        │
+│  [     Add to Cart     ]                │
+└─────────────────────────────────────────┘
+```
+
+### Cart Modal
+
+```
+┌─────────────────────────────────────────┐
+│  Your Cart                         [X]  │
+├─────────────────────────────────────────┤
+│  Digoxin 0.125 mg                       │
+│  Generic: Digoxin                       │
+│  Dosage: 1 tablet daily                 │
+│  [-] 1 [+]          Rs. 9.00            │
+├─────────────────────────────────────────┤
+│  Total:                         Rs. 9.00│
+│                                         │
+│  [  Continue Shopping  ] [  Checkout  ] │
+└─────────────────────────────────────────┘
+```
+
+## API Endpoints
+
+| Endpoint | Method | Description |
+|----------|--------|-------------|
+| `/` | GET | Login page |
+| `/scanner` | GET | Main scanner interface |
+| `/upload` | POST | Upload prescription image |
+| `/api/cart/add` | POST | Add item to cart |
+| `/api/cart` | GET | Get cart items |
+| `/api/cart/update` | POST | Update cart quantity |
+| `/api/cart/remove` | POST | Remove item from cart |
+| `/api/medicines/search` | GET | Search medicine database |
+
+## Key Components
+
+### Backend (app.py)
+- **Upload Handler**: Processes images, tries hash match first
+- **Cart API**: Session-based cart management
+- **Database Lookup**: Fast hash-based prescription matching
+
+### Frontend (static/script.js)
+- **displayResults()**: Shows extracted text → match → cart flow
+- **addPrescriptionToCart()**: Adds matched medicine to cart
+- **showCart()**: Displays cart modal with prices
+- **updateCartUI()**: Updates cart badge and totals
+
+### Recognition (prescription_*.py)
+- **prescription_lookup.py**: Hash-based image matching
+- **prescription_recognizer.py**: Text-based keyword matching
+
+## Configuration
+
+### Cache Busting
+Update version in `templates/index.html` when changing JS/CSS:
+```html
+<script src="/static/script.js?v=14"></script>
+```
+
+### Prices
+Edit in `prescription_database.json` and `prescription_texts.json`:
+```json
+"price": "Rs. 9.00",
+"price_num": 9.0
+```
+
+## Development
+
+### Adding a New Prescription
+
+1. Add image to `prescriptions/6.jpg`
+2. Register image hash:
+   ```bash
+   python setup_prescriptions.py
+   ```
+3. Add extracted text to `prescription_texts.json`
+4. Add entry to `prescription_database.json`
+5. Update cache version in `index.html`
+
+### Testing Recognition
+
 ```bash
-curl -X POST "http://localhost:8000/upload_prescription" \
-     -H "Content-Type: multipart/form-data" \
-     -F "file=@prescription.jpg" \
-     -F "user_id=1"
+# Test text recognition
+python prescription_recognizer.py "digoxin 0.125 tablet daily"
+
+# Test image lookup
+python prescription_lookup.py prescriptions/1.jpg
 ```
 
-### Get Pending Prescriptions
-```bash
-curl "http://localhost:8000/admin/prescriptions/pending"
-```
+## Notes
 
-### Verify Prescription
-```bash
-curl -X POST "http://localhost:8000/admin/verify_prescription/{prescription_id}?approved=true"
-```
+- **5 Prescription Logic**: Currently using hash + keyword matching for the 5 known prescriptions
+- **TrOCR/ViT**: Available in `model_runner.py` but not active in main flow (can be enabled)
+- **Speed**: Hash matching is instant; keyword matching is fast; TrOCR is slower
+- **Accuracy**: Hash > Keywords > TrOCR for these 5 prescriptions
 
-### Get User Cart
-```bash
-curl "http://localhost:8000/cart/1"
-```
+## Troubleshooting
 
-## 🔧 Configuration
+### "Failed to fetch" Error
+- Server not running: Start with `python -m uvicorn app:app --host 0.0.0.0 --port 8000`
+- Port in use: Kill existing Python processes or use different port
 
-### Environment Variables
-- `MEDICINE_CSV`: Path to medicine database (default: "data/medicines.csv")
-- `UPLOAD_DIR`: Upload directory (default: "uploads")
-- `PRESCRIPTIONS_DB`: Prescriptions storage (default: "data/prescriptions.json")
-- `CARTS_DB`: Cart storage (default: "data/carts.json")
+### Changes not reflecting
+- Hard refresh: `Ctrl + Shift + R`
+- Increment cache version in `index.html`
+- Clear browser cache
 
-### TrOCR Model Integration
-To use the trained TrOCR model:
-1. Train the model using `src/train_ocr.py`
-2. Update the `perform_ocr()` function in `app.py` to load the trained model
-3. Replace the placeholder OCR with actual model inference
-
-## 🚀 Future Enhancements
-
-- **Database Integration**: Replace JSON files with PostgreSQL/MySQL
-- **User Authentication**: Add user login and authentication
-- **Payment Integration**: Add payment processing for cart checkout
-- **Mobile App**: Create mobile application
-- **Advanced OCR**: Integrate trained TrOCR model
-- **Analytics**: Add prescription analytics and reporting
-- **Notifications**: Email/SMS notifications for prescription status
-
-## 🐛 Troubleshooting
-
-### Common Issues
-1. **Medicine database not found**: Run `python setup_medicine_db.py`
-2. **OCR not working**: Check if TrOCR model is properly trained and integrated
-3. **Upload errors**: Ensure uploads directory exists and has write permissions
-4. **API errors**: Check FastAPI logs for detailed error messages
-
-### Logs
-- FastAPI logs: Check console output when running `uvicorn app:app --reload`
-- Error logs: Check application console for detailed error messages
-
-## 📄 License
-
-This project is for educational and demonstration purposes.
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Test thoroughly
-5. Submit a pull request
-
-## 📞 Support
-
-For issues and questions:
-- Check the troubleshooting section
-- Review API documentation at http://localhost:8000/docs
-- Check console logs for error details
-
----
-
-**🎉 Happy Prescription Scanning!**
+### Prescription not matching
+- Ensure image is one of 1.jpg - 5.jpg
+- Check `prescription_database.json` has correct hashes
+- Run `python setup_prescriptions.py` to re-register images
+#   s c a n n e r _ p r e c  
+ 
